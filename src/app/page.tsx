@@ -9,6 +9,7 @@ import { homeFaqs } from "@/content/faqs";
 import { locations } from "@/content/locations";
 import { services } from "@/content/services";
 import { blogPosts, formatBlogDate, postPath, readingTimeMinutes } from "@/data/blog";
+import { homeAreaImage, homeHero, homePhotoCreditLine, homeServiceImages } from "@/data/home-media";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
@@ -33,7 +34,24 @@ export default function HomePage() {
       />
       <JsonLd data={faqJsonLd(homeFaqs)} />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }])} />
-      <section className="hero">
+      <section className="hero hero-photo">
+        <picture className="hero-picture">
+          <source
+            media="(max-width: 760px)"
+            srcSet={homeHero.mobileSrc}
+            width={homeHero.mobileWidth}
+            height={homeHero.mobileHeight}
+          />
+          <img
+            src={homeHero.desktopSrc}
+            width={homeHero.desktopWidth}
+            height={homeHero.desktopHeight}
+            alt={homeHero.alt}
+            fetchPriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
         <div className="hero-inner">
           <p>Fort Mill · Rock Hill · Charlotte · York County</p>
           <h1>Crawl space repair for wet Carolina Piedmont homes</h1>
@@ -50,6 +68,10 @@ export default function HomePage() {
               Call {site.phoneDisplay}
             </a>
           </div>
+          <p className="hero-disclosure">
+            AI illustration of a fictional encapsulated crawl space. This image does not show a
+            company job.
+          </p>
           <div className="hero-points">
             <div>
               <strong>Free moisture inspection</strong>
@@ -76,14 +98,46 @@ export default function HomePage() {
           free moisture inspection if you’re unsure where to start.
         </p>
         <div className="card-grid">
-          {services.map((service) => (
-            <article className="card" key={service.slug}>
-              <h3>{service.name}</h3>
-              <p>{service.description}</p>
-              <Link href={`/services/${service.slug}`}>Read about {service.shortName}</Link>
-            </article>
-          ))}
+          {services.map((service) => {
+            const image = homeServiceImages[service.slug];
+            return (
+              <article className="card service-card" key={service.slug}>
+                {image ? (
+                  <figure className="service-card-media">
+                    <img
+                      src={image.src}
+                      alt={image.alt}
+                      width={image.width}
+                      height={image.height}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption>
+                      {image.kind === "ai" ? (
+                        <span>AI illustration. Fictional example, not a company job.</span>
+                      ) : (
+                        <a href={image.guide} rel="noopener noreferrer">
+                          {image.credit}
+                        </a>
+                      )}
+                    </figcaption>
+                  </figure>
+                ) : null}
+                <h3>{service.name}</h3>
+                <p>{service.description}</p>
+                <Link href={`/services/${service.slug}`}>Read about {service.shortName}</Link>
+              </article>
+            );
+          })}
         </div>
+        <p className="photo-credit-line">
+          {homePhotoCreditLine}{" "}
+          <a href="https://basc.pnnl.gov/help" rel="noopener noreferrer">
+            DOE image reuse
+          </a>
+          . These photographs illustrate crawl space conditions. They are not Fort Mill Crawl
+          Space jobs.
+        </p>
       </section>
 
       <section className="section">
@@ -106,7 +160,27 @@ export default function HomePage() {
       </section>
 
       <section className="section">
-        <h2>Local crawl space pages</h2>
+        <div className="area-intro">
+          <div>
+            <h2>Local crawl space pages</h2>
+            <p className="lede">
+              These pages cover Fort Mill, Rock Hill, Charlotte, Tega Cay, Lake Wylie, and
+              Indian Land. The house photo is an AI illustration of a fictional home. It is not
+              a specific neighborhood, address, or company project.
+            </p>
+          </div>
+          <figure className="area-photo">
+            <img
+              src={homeAreaImage.src}
+              alt={homeAreaImage.alt}
+              width={homeAreaImage.width}
+              height={homeAreaImage.height}
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>AI illustration. Fictional home, not a local listing or job.</figcaption>
+          </figure>
+        </div>
         <div className="card-grid">
           {locations.map((location) => (
             <article className="card" key={location.slug}>
