@@ -1,6 +1,12 @@
+export type FaqLink = {
+  href: string;
+  label: string;
+};
+
 export type FaqItem = {
   question: string;
   answer: string;
+  links?: FaqLink[];
 };
 
 export type ContentSection = {

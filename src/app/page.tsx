@@ -71,9 +71,9 @@ export default function HomePage() {
         <QuickAnswer>{quickAnswer}</QuickAnswer>
         <h2>Crawl space services across the Charlotte metro</h2>
         <p className="lede">
-          Searchers looking for crawl space encapsulation, crawl space repair, vapor barriers,
-          crawl space mold, or sagging floor repair in Fort Mill and nearby towns land on a
-          dedicated page for each job.
+          Start with what you’ve noticed at home. Puddles after a storm point to a different
+          problem than dripping air ducts on a hot afternoon. Choose a service below or book a
+          free moisture inspection if you’re unsure where to start.
         </p>
         <div className="card-grid">
           {services.map((service) => (

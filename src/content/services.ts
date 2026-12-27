@@ -324,6 +324,12 @@ export const services: ServicePage[] = [
         answer:
           "Encapsulation helps prevent new growth by controlling moisture. Existing mold still needs to be cleaned or removed first. Sealing a dirty, wet crawl space traps the problem.",
       },
+      {
+        question: "Will a dehumidifier take care of mold I can already see on the floor joists?",
+        answer:
+          "A dehumidifier can lower humidity, but existing mold still needs cleanup. Ask the inspector to identify what is keeping the wood damp, document the affected areas and explain how they’ll check that the wood dries afterward. If a leak or standing water is involved, that needs attention too.",
+        links: [{ href: "/services/crawl-space-dehumidifiers", label: "Compare humidity control options" }],
+      },
     ],
     related: [
       "crawl-space-encapsulation",
@@ -564,6 +570,12 @@ export const services: ServicePage[] = [
         answer:
           "No. Insulation slows heat flow. Moisture control comes from drainage, a vapor barrier, air sealing, and humidity control.",
       },
+      {
+        question: "Can fallen crawl space insulation be put back up, or does it need to be replaced?",
+        answer:
+          "Dry, clean fiberglass that still holds its shape can sometimes be secured back against the floor above. Wet, moldy or crumbling sections need closer inspection and may need replacement. Find out whether a leak, condensation or failed supports caused the insulation to fall so the fix lasts.",
+        links: [{ href: "/services/crawl-space-mold-remediation", label: "Check for signs of moisture damage" }],
+      },
     ],
     related: [
       "crawl-space-encapsulation",
@@ -642,6 +654,12 @@ export const services: ServicePage[] = [
         question: "How fast can a real estate crawl space inspection be scheduled?",
         answer:
           "Transaction timelines are tight. Call with the inspection deadline and the property address. We schedule moisture inspections around Fort Mill, Rock Hill, Charlotte, and nearby towns as the calendar allows.",
+      },
+      {
+        question: "My SC CL-100 or NC WDIR shows 20% wood moisture. Do I need new joists before closing?",
+        answer:
+          "That reading alone doesn’t tell you whether the joists need replacing. On [South Carolina’s wood infestation report](https://www.law.cornell.edu/regulations/south-carolina/R-27-1085), 20% or higher counts as excessive wood moisture. [North Carolina’s wood-destroying insect report](https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/structural/consumer-information/homeowners-guide-wood-destroying-insect-report) flags that level as a condition that can favor termites. Ask where the reading was taken, what is keeping the wood damp and whether a qualified professional found decay or loss of strength. Those official pest reports are separate from a Fort Mill Crawl Space moisture inspection.",
+        links: [{ href: "/contact", label: "Request a pre-closing moisture inspection" }],
       },
     ],
     related: [

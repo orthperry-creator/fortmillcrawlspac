@@ -1,25 +1,16 @@
 import { CtaBand } from "@/components/CtaBand";
-import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { QuickAnswer } from "@/components/QuickAnswer";
 import { site } from "@/config/site";
-import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
+import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "How Fort Mill Crawl Space Inspections and Repairs Work",
   description:
-    "How Fort Mill Crawl Space inspects moisture, writes a scope, and repairs crawl spaces without invented reviews or license claims.",
+    "What a free Fort Mill Crawl Space moisture inspection measures, how findings are explained, and how a written repair scope is prepared.",
   path: "/about",
 });
-
-const faqs = [
-  {
-    question: "Why are there no customer reviews on this site?",
-    answer:
-      "This site does not invent testimonials, star ratings, or years-in-business claims. Trust is built with a documented inspection, a written scope, and local building-science explanations.",
-  },
-];
 
 export default function AboutPage() {
   return (
@@ -31,7 +22,6 @@ export default function AboutPage() {
           path: "/about",
         })}
       />
-      <JsonLd data={faqJsonLd(faqs)} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
@@ -42,19 +32,20 @@ export default function AboutPage() {
         <div className="page-hero-inner">
           <h1>How we inspect and repair crawl spaces</h1>
           <QuickAnswer>
-            Fort Mill Crawl Space starts with a free moisture inspection, then a written scope
-            if a repair is warranted. We explain humidity, wood moisture, drainage, and
-            structure in plain language. This site does not invent reviews, star ratings, or
-            license numbers. The inspection notes are the proof of what your crawl space needs.
+            We measure humidity and wood moisture, check for standing water and look at the
+            condition of your insulation. We’ll explain what we found and what may be causing
+            it. If repairs make sense, you’ll get a written scope and price range to review
+            before you decide. There’s no obligation to hire us.
           </QuickAnswer>
         </div>
       </section>
       <section className="section prose">
-        <h2>What we will and will not claim</h2>
+        <h2>What you’ll learn from your free inspection</h2>
         <p>
-          {site.inspectionPromise} We do not publish fabricated testimonials or years-in-business
-          claims. When a tracking phone number, partner license, or insurance certificate is
-          ready, it belongs in the site config and on this page as a real credential.
+          We measure humidity and wood moisture, check for standing water and look at the
+          condition of your insulation. We’ll explain what we found and what may be causing it.
+          If repairs make sense, you’ll get a written scope and price range to review before you
+          decide. There’s no obligation to hire us.
         </p>
         <h2>The repair sequence</h2>
         <ol className="plain-list">
@@ -69,8 +60,6 @@ export default function AboutPage() {
           admit more moisture than they remove. Wood that stays wet can decay. Those facts
           drive the recommendations on every service and city page.
         </p>
-        <h2>About FAQs</h2>
-        <FaqList faqs={faqs} />
       </section>
       <CtaBand />
     </>

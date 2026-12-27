@@ -63,6 +63,18 @@ export const locations: LocationPage[] = [
         answer:
           "We schedule moisture inspections across Fort Mill, including Baxter Village, Springfield, Kingsley, Regent Park, and nearby Tega Cay and Indian Land.",
       },
+      {
+        question: "My Fort Mill home already has plastic on the ground. Do I still need full encapsulation?",
+        answer:
+          "You may only need to repair the liner. If the wood stays dry and a few seams have opened, resealing them may be enough. If humidity stays high even with the soil covered, check for humid air entering through vents, plumbing leaks and standing water. Those findings help determine whether drainage, sealing or humidity control would help.",
+        links: [{ href: "/services/vapor-barrier-installation", label: "See how vapor barriers are installed" }],
+      },
+      {
+        question: "Could a damp crawl space be making the edges of my hardwood floors curl up?",
+        answer:
+          "Yes. Raised edges with a lower center are called cupping. Moisture from below can cause it, and so can a leak inside the house. Have the flooring and subfloor checked for moisture and compare the readings with conditions underneath the affected room. Resolve the moisture source before deciding whether to refinish the floor.",
+        links: [{ href: "/contact", label: "Request a moisture inspection" }],
+      },
     ],
   },
   {
@@ -125,6 +137,12 @@ export const locations: LocationPage[] = [
         answer:
           "Yes. We install 12-mil and 20-mil crawl space liners and can upgrade the job to full encapsulation when humidity readings call for it.",
       },
+      {
+        question: "Water gets into my Rock Hill crawl space only after heavy rain. Do I need a French drain?",
+        answer:
+          "Start with where the rain goes. Overflowing gutters, short downspouts and soil sloping toward the house can all send water against the foundation. Correcting the runoff may solve the problem. If water still seeps in along the footings or rises through the soil, an interior drain and sump pump may be worth considering.",
+        links: [{ href: "/services/crawl-space-waterproofing", label: "Explore crawl space drainage options" }],
+      },
     ],
   },
   {
@@ -186,6 +204,19 @@ export const locations: LocationPage[] = [
         question: "What does crawl space encapsulation cost in Charlotte?",
         answer:
           "Published ranges are similar across the metro: about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier, before drainage or structural add-ons.",
+      },
+      {
+        question:
+          "I already have a French drain, sump pump and vapor barrier. Why is my crawl space still humid?",
+        answer:
+          "The drain and pump handle liquid water. The liner slows moisture coming up from the soil. Humid Charlotte summer air can still enter through vents, gaps or a loose access door. Check that the pump discharges away from the house, inspect the liner seams and track humidity before deciding whether to seal the space or add a dehumidifier.",
+        links: [{ href: "/services/crawl-space-dehumidifiers", label: "Learn how humidity control works" }],
+      },
+      {
+        question: "Why are my air ducts dripping in summer, and should I call an HVAC company first?",
+        answer:
+          "Warm, humid air can condense on cold ductwork. If droplets cover several ducts on hot afternoons, check crawl space humidity and duct insulation. If water collects near the indoor AC unit or its drain line, start with an HVAC technician to check for a clog or leak.",
+        links: [{ href: "/services/crawl-space-insulation", label: "Read about crawl space insulation" }],
       },
     ],
   },

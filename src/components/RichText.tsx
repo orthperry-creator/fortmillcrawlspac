@@ -23,7 +23,7 @@ export function RichText({ text }: { text: string }) {
       );
     } else {
       nodes.push(
-        <a key={`${href}-${match.index}`} href={href}>
+        <a key={`${href}-${match.index}`} href={href} rel="noopener noreferrer">
           {label}
         </a>,
       );

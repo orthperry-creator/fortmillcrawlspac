@@ -31,6 +31,13 @@ export const homeFaqs: FaqItem[] = [
     answer:
       "Yes. We inspect crawl space moisture and wood condition for buyers and sellers and can scope repairs. Official SC CL-100 and NC WDIR wood-destroying insect reports are issued by licensed pest professionals; our notes cover moisture and repair prep.",
   },
+  {
+    question:
+      "How do I choose a crawl space company in Fort Mill, Rock Hill or Charlotte when the quotes are thousands of dollars apart?",
+    answer:
+      "Ask each company to show you what got wet, how they measured the moisture and which repair addresses the cause. Compare the same square footage, liner coverage, drainage, dehumidifier model, electrical work and warranty terms. Fort Mill Crawl Space offers a free moisture inspection and a written repair scope when work is recommended.",
+    links: [{ href: "/crawl-space-encapsulation-cost", label: "Compare repair costs" }],
+  },
 ];
 
 export const costFaqs: FaqItem[] = [
@@ -58,5 +65,12 @@ export const costFaqs: FaqItem[] = [
     question: "Does a higher price always mean a better crawl space repair?",
     answer:
       "No. The right scope matches the moisture source. A dry crawl space may need only a better liner. A flooding crawl space needs drainage first. Paying for encapsulation over standing water is the expensive mistake.",
+  },
+  {
+    question:
+      "Is $10,000 a reasonable quote to encapsulate a 1,600-square-foot crawl space in Charlotte?",
+    answer:
+      "Yes, if the quote includes a dehumidifier, $10,000 falls within our estimator’s range. For 1,600 square feet of crawl space with no extra repairs selected, our planning ranges are $2,600–$5,100 for a vapor barrier, $5,400–$9,900 for encapsulation alone and $7,400–$13,400 for encapsulation with a dehumidifier. Ask which drainage, cleanup and wood repairs the quote includes.",
+    links: [{ href: "/services/crawl-space-encapsulation", label: "Compare encapsulation options" }],
   },
 ];
