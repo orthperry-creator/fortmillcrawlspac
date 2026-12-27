@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { site } from "@/config/site";
 import { sql } from "@/lib/db";
+import { sendLeadEmail } from "@/lib/lead-email";
 
 const hits = new Map<string, number[]>();
 const WINDOW_MS = 15 * 60 * 1000;
@@ -122,7 +123,7 @@ export async function POST(request: Request) {
     ],
   );
 
-  await forwardLead({
+  const lead = {
     id,
     name,
     phone,
@@ -135,7 +136,10 @@ export async function POST(request: Request) {
     sourcePage,
     estimateLow,
     estimateHigh,
-  });
+  };
+
+  await forwardLead(lead);
+  await sendLeadEmail(lead).catch(() => false);
 
   return Response.json({ ok: true, id });
 }

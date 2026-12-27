@@ -12,7 +12,7 @@ Edit `src/config/site.ts`:
 
 ## Leads
 
-Inspection requests post to `/api/leads`. They are stored in Postgres when `DATABASE_URL` is set, and in local PGlite otherwise. If `LEAD_WEBHOOK_URL` is set to an `https` URL, each lead is also forwarded there.
+Inspection requests post to `/api/leads`. They are stored in Postgres when `DATABASE_URL` is set, and in local PGlite otherwise. Each saved lead is emailed to `leadNotifyEmail` in `src/config/site.ts` when `RESEND_API_KEY` is set. If `LEAD_WEBHOOK_URL` is set to an `https` URL, each lead is also forwarded there.
 
 ## Local development
 

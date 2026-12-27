@@ -14,7 +14,7 @@ const faqs = [
   {
     question: "What happens to an inspection request?",
     answer:
-      "Name, phone, email, town, symptoms, and notes are stored so the request is not lost, and they are used only to schedule and follow up on the moisture inspection.",
+      "Name, phone, email, town, symptoms, and notes are stored and emailed to the business owner so the request is not lost and can be scheduled or sent to a local service partner.",
   },
 ];
 
@@ -36,8 +36,10 @@ export default function PrivacyPage() {
           details are used to schedule and follow up on the inspection.
         </p>
         <p>
-          If a lead webhook is configured, the same request may be forwarded to that
-          destination for scheduling. We do not sell inspection requests. Questions can go to{" "}
+          The request is emailed to the business owner at {site.leadNotifyEmail} so it can be
+          scheduled or sent to a local service partner. If a lead webhook is configured, the
+          same request may also be forwarded to that destination. We do not sell inspection
+          requests. Questions can go to{" "}
           <a href={`mailto:${site.email}`}>{site.email}</a>.
         </p>
         <FaqList faqs={faqs} />
