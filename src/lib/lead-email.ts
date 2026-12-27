@@ -13,6 +13,14 @@ export type LeadEmail = {
   sourcePage: string;
   estimateLow: number | null;
   estimateHigh: number | null;
+  landingPage: string;
+  referrer: string;
+  utmSource: string;
+  utmMedium: string;
+  utmCampaign: string;
+  utmTerm: string;
+  utmContent: string;
+  submittedAt: string;
 };
 
 function line(label: string, value: string): string {
@@ -38,6 +46,18 @@ export function leadEmailText(lead: LeadEmail): string {
     line("Page", lead.sourcePage),
     line("Ballpark", estimate),
     line("Lead ID", lead.id),
+    "",
+    "Lead Tracking & Attribution",
+    line("Lead ID", lead.id),
+    line("Source Page", lead.sourcePage),
+    line("Landing Page", lead.landingPage),
+    line("Referrer", lead.referrer),
+    line("UTM Source", lead.utmSource),
+    line("UTM Medium", lead.utmMedium),
+    line("UTM Campaign", lead.utmCampaign),
+    line("UTM Term", lead.utmTerm),
+    line("UTM Content", lead.utmContent),
+    line("Timestamp", lead.submittedAt),
   ].join("\n");
 }
 

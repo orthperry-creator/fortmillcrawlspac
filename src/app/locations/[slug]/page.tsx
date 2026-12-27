@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadForm } from "@/components/LeadForm";
+import { PublicSources } from "@/components/PublicSources";
 import { QuickAnswer } from "@/components/QuickAnswer";
 import { getLocation, locations } from "@/content/locations";
 import { services } from "@/content/services";
@@ -87,6 +88,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
               </li>
             ))}
           </ul>
+          <PublicSources />
           <h2>{location.name} crawl space FAQs</h2>
           <FaqList faqs={location.faqs} />
         </article>
@@ -94,11 +96,15 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
           <h2>Free inspection in {location.name}</h2>
           <LeadForm
             defaultTown={
-              location.slug === "tega-cay-lake-wylie-sc"
+              location.slug === "tega-cay-lake-wylie-sc" || location.slug === "tega-cay-sc"
                 ? "Tega Cay"
-                : location.name === "Charlotte"
-                  ? "Charlotte"
-                  : location.name
+                : location.slug === "lake-wylie-sc"
+                  ? "Lake Wylie"
+                  : location.slug === "south-charlotte-nc"
+                    ? "South Charlotte"
+                    : location.name === "Charlotte"
+                      ? "Charlotte"
+                      : location.name
             }
             sourcePage={`/locations/${location.slug}`}
           />

@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { site } from "@/config/site";
 import { estimateCrawlSpaceCost, formatUsd, type PackageTier } from "@/lib/estimate";
+import { trackEstimatorUse } from "@/lib/tracking";
 import { LeadForm } from "./LeadForm";
 
 const tiers: { id: PackageTier; label: string; detail: string }[] = [
@@ -20,6 +21,10 @@ export function CostEstimator() {
     () => estimateCrawlSpaceCost({ squareFeet, symptoms, tier }),
     [squareFeet, symptoms, tier],
   );
+
+  function noteEstimatorUse(nextSqft = squareFeet, nextTier = tier) {
+    trackEstimatorUse(nextSqft, nextTier);
+  }
 
   function toggleSymptom(symptom: string) {
     setSymptoms((current) =>
@@ -50,7 +55,11 @@ export function CostEstimator() {
             max={4000}
             step={50}
             value={squareFeet}
-            onChange={(event) => setSquareFeet(Number(event.target.value))}
+            onChange={(event) => {
+              const next = Number(event.target.value);
+              setSquareFeet(next);
+              noteEstimatorUse(next, tier);
+            }}
           />
           <strong>{squareFeet.toLocaleString()} sq ft</strong>
         </label>
@@ -63,7 +72,10 @@ export function CostEstimator() {
                   type="radio"
                   name="tier"
                   checked={tier === item.id}
-                  onChange={() => setTier(item.id)}
+                  onChange={() => {
+                    setTier(item.id);
+                    noteEstimatorUse(squareFeet, item.id);
+                  }}
                 />
                 <strong>{item.label}</strong>
                 <span>{item.detail}</span>

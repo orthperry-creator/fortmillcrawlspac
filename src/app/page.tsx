@@ -164,9 +164,9 @@ export default function HomePage() {
           <div>
             <h2>Local crawl space pages</h2>
             <p className="lede">
-              These pages cover Fort Mill, Rock Hill, Charlotte, Tega Cay, Lake Wylie, and
-              Indian Land. The house photo is an AI illustration of a fictional home. It is not
-              a specific neighborhood, address, or company project.
+              These pages cover Fort Mill, Rock Hill, Indian Land, Tega Cay, Lake Wylie, and
+              South Charlotte, plus Charlotte. The house photo is an AI illustration of a
+              fictional home. It is not a specific neighborhood, address, or company project.
             </p>
           </div>
           <figure className="area-photo">

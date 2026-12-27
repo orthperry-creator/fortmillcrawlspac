@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
 import { Fraunces, Source_Sans_3 } from "next/font/google";
+import Script from "next/script";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { MobileBar } from "@/components/MobileBar";
+import { TrackingBoot } from "@/components/TrackingBoot";
 import { site } from "@/config/site";
 import { localBusinessJsonLd } from "@/lib/jsonld";
 import "./globals.css";
+
+const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() ?? "";
+const gaEnabled = /^G-[A-Z0-9]+$/.test(gaId);
 
 const sourceSans = Source_Sans_3({
   variable: "--font-source-sans",
@@ -53,6 +58,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <Footer />
         <MobileBar />
+        <TrackingBoot />
+        {gaEnabled ? (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
+            <Script id="ga4" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`}
+            </Script>
+          </>
+        ) : null}
       </body>
     </html>
   );

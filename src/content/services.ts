@@ -412,21 +412,113 @@ export const services: ServicePage[] = [
       },
     ],
     related: [
+      "crawl-space-drainage",
       "crawl-space-encapsulation",
       "structural-joist-repair",
       "crawl-space-mold-remediation",
     ],
   },
   {
-    slug: "structural-joist-repair",
-    name: "Structural Joist Repair",
-    shortName: "Joist repair",
-    title: "Sagging Floor & Crawl Space Joist Repair | Fort Mill SC",
+    slug: "crawl-space-drainage",
+    name: "Crawl Space Drainage",
+    shortName: "Drainage",
+    title: "Crawl Space Drainage, French Drains & Sump Pumps | Fort Mill",
     description:
-      "Sagging floor and crawl space joist repair for Fort Mill, Rock Hill, and Charlotte homes: rotted floor joists, girders, sill plates, and support jacks.",
-    h1: "Sagging floor, joist, girder, and sill plate repair",
+      "Crawl space drainage for Fort Mill, Rock Hill, and Charlotte homes: interior French drains, perimeter drain tile, sump pumps, battery backups, and downspout runoff.",
+    h1: "Crawl space drainage for French drains, sump pumps, and runoff",
     quickAnswer:
-      "Sagging floors often start in a wet crawl space, where joists, girders, or sill plates lose strength as wood moisture stays high. Repair can include sistering damaged joists, replacing rotted sills, and adding adjustable support jacks. Moisture control has to follow, or the new wood faces the same conditions.",
+      "Crawl space drainage moves bulk water out of the crawl space so soil, piers, and joists can dry. Interior French drains or perimeter drain tile collect water and send it to a sump pump. Battery backup matters when storms and outages overlap. Exterior grading and downspouts still have to stop dumping water at the foundation. Drainage is quoted after inspection; it is separate from encapsulation pricing.",
+    intro: [
+      "Drainage is the bulk-water repair. Waterproofing is the broader moisture-control job that includes drainage plus the conditions that let water keep entering. This page covers the drain system itself: where water is collected, how it is pumped, and where it is discharged.",
+      "Red clay, lake lots, and short downspouts all show up here. A sump that discharges beside the foundation just recycles the same water.",
+    ],
+    keywords: [
+      "crawl space drainage",
+      "crawl space French drain",
+      "crawl space sump pump",
+      "perimeter drain tile crawl space",
+      "crawl space battery backup",
+    ],
+    sections: [
+      {
+        heading: "Interior French drains and perimeter drain tile",
+        body: [
+          "An interior French drain, sometimes called drain tile, is a perforated pipe set in gravel along the crawl space perimeter or at low points. It collects water that enters at the footing or through the soil and carries it to a sump.",
+          "The drain does not replace exterior grading. It manages water that has already reached the crawl space.",
+        ],
+      },
+      {
+        heading: "Sump pumps and battery backups",
+        body: [
+          "The sump pump lifts collected water out of the crawl space. Discharge should leave the foundation, not dump beside the wall. A battery backup is worth planning where heavy storms and power outages happen together.",
+        ],
+      },
+      {
+        heading: "Discharge routing, grading, and downspouts",
+        body: [
+          "Discharge piping needs a clear path away from the house. Short downspouts, clogged gutters, and soil that slopes toward the foundation can overwhelm an interior drain. Those exterior conditions are part of the drainage inspection.",
+          "After drainage and drying, encapsulation or a vapor barrier can address remaining humidity. See the waterproofing page for how drainage fits the larger moisture plan.",
+        ],
+      },
+    ],
+    includes: [
+      "Water-entry and discharge inspection",
+      "Interior French drain or perimeter drain recommendation",
+      "Sump pit, pump, and battery-backup planning",
+      "Discharge routing away from the foundation",
+      "Notes on grading and downspout runoff",
+      "Drying plan before a liner is installed",
+    ],
+    signs: [
+      "Standing water after storms",
+      "Sump that cannot keep up or never runs",
+      "Water lines on foundation walls",
+      "Downspouts dumping at the crawl space wall",
+      "Musty odor that returns after every rain",
+    ],
+    faqs: [
+      {
+        question: "What is the difference between crawl space drainage and waterproofing?",
+        answer:
+          "Drainage is the system that collects and removes bulk water: drains, sump, and discharge. Waterproofing is the broader plan that includes drainage plus the grading, drying, and moisture control needed so water stops damaging the crawl space.",
+      },
+      {
+        question: "Do I need a French drain in my crawl space?",
+        answer:
+          "A French drain is useful when water collects along the foundation or low points and cannot leave on its own. It is not a substitute for fixing downspouts that dump at the wall.",
+      },
+      {
+        question: "Should a crawl space sump pump have a battery backup?",
+        answer:
+          "Yes, where storms and power outages overlap. A pump that stops during an outage cannot protect a crawl space that takes water in that same storm.",
+      },
+      {
+        question: "How much does crawl space drainage cost?",
+        answer:
+          "Drainage is quoted after inspection because water volume, access, discharge path, and pump needs vary. Encapsulation planning ranges on the cost guide do not include a drain or sump.",
+      },
+      {
+        question: "Can drainage and encapsulation be done together?",
+        answer:
+          "Yes, in that order. Drain and dry the crawl space first. Then a liner and humidity control can keep the dried space stable.",
+      },
+    ],
+    related: [
+      "crawl-space-waterproofing",
+      "crawl-space-encapsulation",
+      "structural-joist-repair",
+    ],
+  },
+  {
+    slug: "structural-joist-repair",
+    name: "Structural Crawl Space Repair",
+    shortName: "Structural repair",
+    title: "Structural Crawl Space Repair & Sagging Floors | Fort Mill SC",
+    description:
+      "Structural crawl space repairs for Fort Mill, Rock Hill, and Charlotte homes: sagging or bouncy floors, sistered joists, beam and pier stabilization, and subfloor rot.",
+    h1: "Structural crawl space repairs for sagging floors, joists, and piers",
+    quickAnswer:
+      "Structural crawl space repairs fix sagging or bouncy floors after moisture has weakened joists, beams, piers, or the subfloor. Common work includes sistering joists, stabilizing beams and piers, and replacing rotted subfloor or sill wood. Moisture control has to follow, or the new wood faces the same conditions.",
     intro: [
       "A floor that bounces, slopes, or cracks tile is not always a finish problem. In crawl space homes across Fort Mill, Rock Hill, and older Charlotte neighborhoods, the cause is often below: undersized or damaged joists, a sagging girder, settled piers, or a sill plate that has decayed against damp masonry.",
       "We inspect the crawl space structure with moisture readings. Repair without drying the space leaves new lumber in the same wet air that damaged the old lumber.",

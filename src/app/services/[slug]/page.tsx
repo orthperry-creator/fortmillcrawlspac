@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadForm } from "@/components/LeadForm";
+import { PublicSources } from "@/components/PublicSources";
 import { QuickAnswer } from "@/components/QuickAnswer";
 import { ServiceMedia } from "@/components/ServiceMedia";
 import { getService, services } from "@/content/services";
@@ -86,6 +87,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <li key={item}>{item}</li>
             ))}
           </ul>
+          <PublicSources />
           <h2>{service.name} FAQs</h2>
           <FaqList faqs={service.faqs} />
           {related.length > 0 ? (

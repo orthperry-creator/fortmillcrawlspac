@@ -37,9 +37,10 @@ export default function PrivacyPage() {
         </p>
         <p>
           The request is emailed to the business owner at {site.leadNotifyEmail} so it can be
-          scheduled or sent to a local service partner. If a lead webhook is configured, the
-          same request may also be forwarded to that destination. We do not sell inspection
-          requests. Questions can go to{" "}
+          scheduled or sent to a local service partner. The email includes a lead ID, the page
+          where the form was sent, the first landing page, the referrer, and any campaign
+          parameters from the visit. If a lead webhook is configured, the same request may also
+          be forwarded to that destination. We do not sell inspection requests. Questions can go to{" "}
           <a href={`mailto:${site.email}`}>{site.email}</a>.
         </p>
         <FaqList faqs={faqs} />

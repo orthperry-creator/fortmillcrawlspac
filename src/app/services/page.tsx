@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Crawl Space Services in Fort Mill, Rock Hill & Charlotte",
   description:
-    "Crawl space encapsulation, vapor barriers, dehumidifiers, mold remediation, waterproofing, insulation, joist repair, and real estate inspections.",
+    "Crawl space encapsulation, vapor barriers, dehumidifiers, mold remediation, waterproofing, drainage, insulation, structural repair, and real estate inspections.",
   path: "/services",
 });
 
@@ -29,7 +29,7 @@ export default function ServicesIndexPage() {
         data={serviceJsonLd({
           name: "Crawl space services",
           description:
-            "Crawl space encapsulation, vapor barriers, dehumidifiers, mold remediation, waterproofing, insulation, joist repair, and real estate inspections.",
+            "Crawl space encapsulation, vapor barriers, dehumidifiers, mold remediation, waterproofing, drainage, insulation, structural repair, and real estate inspections.",
           path: "/services",
         })}
       />

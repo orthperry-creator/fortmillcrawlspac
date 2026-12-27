@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Crawl Space Service Areas | Fort Mill, Rock Hill, Charlotte",
   description:
-    "Crawl space encapsulation and repair across Fort Mill, Rock Hill, Charlotte, Tega Cay, Lake Wylie, and Indian Land.",
+    "Crawl space encapsulation and repair across Fort Mill, Rock Hill, Indian Land, Tega Cay, Lake Wylie, South Charlotte, and Charlotte.",
   path: "/locations",
 });
 

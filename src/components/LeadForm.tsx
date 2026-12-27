@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { site } from "@/config/site";
+import { captureAttribution, trackFormSubmit } from "@/lib/tracking";
 
 type LeadFormProps = {
   defaultService?: string;
@@ -32,6 +33,7 @@ export function LeadForm({
     setStatus("submitting");
     setMessage("");
 
+    const attribution = captureAttribution();
     const payload = {
       name: String(data.get("name") ?? ""),
       phone: String(data.get("phone") ?? ""),
@@ -45,6 +47,7 @@ export function LeadForm({
       sourcePage,
       estimateLow,
       estimateHigh,
+      ...attribution,
     };
 
     try {
@@ -53,12 +56,17 @@ export function LeadForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
-      const result = (await response.json()) as { ok?: boolean; error?: string };
+      const result = (await response.json()) as { ok?: boolean; error?: string; id?: string };
       if (!response.ok || !result.ok) {
         throw new Error(result.error || "Could not send the request.");
       }
+      if (result.id) trackFormSubmit(result.id, sourcePage);
       setStatus("success");
-      setMessage("Request received. We will call to schedule the free moisture inspection.");
+      setMessage(
+        result.id
+          ? `Request received. Lead ID ${result.id}. We will call to schedule the free moisture inspection.`
+          : "Request received. We will call to schedule the free moisture inspection.",
+      );
       form.reset();
     } catch (error) {
       setStatus("error");

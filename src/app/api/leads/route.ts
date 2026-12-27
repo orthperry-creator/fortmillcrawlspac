@@ -1,4 +1,4 @@
-import { randomUUID } from "node:crypto";
+import { randomBytes } from "node:crypto";
 import { site } from "@/config/site";
 import { sql } from "@/lib/db";
 import { sendLeadEmail } from "@/lib/lead-email";
@@ -33,6 +33,16 @@ function isEmail(value: string): boolean {
 
 function isPhone(value: string): boolean {
   return value.replace(/\D/g, "").length >= 10;
+}
+
+function makeLeadId(): string {
+  const now = new Date();
+  const stamp = [
+    now.getUTCFullYear(),
+    String(now.getUTCMonth() + 1).padStart(2, "0"),
+    String(now.getUTCDate()).padStart(2, "0"),
+  ].join("");
+  return `FMCS-${stamp}-${randomBytes(2).toString("hex").toUpperCase()}`;
 }
 
 async function forwardLead(payload: Record<string, unknown>) {
@@ -85,7 +95,14 @@ export async function POST(request: Request) {
   const zip = asString(body.zip, 10);
   const service = asString(body.service, 80);
   const notes = asString(body.notes, 1500);
-  const sourcePage = asString(body.sourcePage, 120);
+  const sourcePage = asString(body.sourcePage, 180);
+  const landingPage = asString(body.landingPage, 300);
+  const referrer = asString(body.referrer, 300);
+  const utmSource = asString(body.utmSource, 120);
+  const utmMedium = asString(body.utmMedium, 120);
+  const utmCampaign = asString(body.utmCampaign, 120);
+  const utmTerm = asString(body.utmTerm, 120);
+  const utmContent = asString(body.utmContent, 120);
   const symptoms = Array.isArray(body.symptoms)
     ? body.symptoms.map((item) => asString(item, 40)).filter((item) => site.symptoms.includes(item as (typeof site.symptoms)[number]))
     : [];
@@ -102,12 +119,14 @@ export async function POST(request: Request) {
 
   const estimateLow = typeof body.estimateLow === "number" ? Math.round(body.estimateLow) : null;
   const estimateHigh = typeof body.estimateHigh === "number" ? Math.round(body.estimateHigh) : null;
-  const id = randomUUID();
+  const id = makeLeadId();
+  const submittedAt = new Date().toISOString();
 
   await sql(
-    `insert into leads (id, name, phone, email, town, zip, service, symptoms, notes, source_page, estimate_low, estimate_high)
-     values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12)`,
+    `insert into leads (id, lead_code, name, phone, email, town, zip, service, symptoms, notes, source_page, estimate_low, estimate_high, landing_page, referrer, utm_source, utm_medium, utm_campaign, utm_term, utm_content)
+     values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20)`,
     [
+      id,
       id,
       name,
       phone,
@@ -120,6 +139,13 @@ export async function POST(request: Request) {
       sourcePage || null,
       estimateLow,
       estimateHigh,
+      landingPage || null,
+      referrer || null,
+      utmSource || null,
+      utmMedium || null,
+      utmCampaign || null,
+      utmTerm || null,
+      utmContent || null,
     ],
   );
 
@@ -136,6 +162,14 @@ export async function POST(request: Request) {
     sourcePage,
     estimateLow,
     estimateHigh,
+    landingPage,
+    referrer,
+    utmSource,
+    utmMedium,
+    utmCampaign,
+    utmTerm,
+    utmContent,
+    submittedAt,
   };
 
   await forwardLead(lead);

@@ -337,6 +337,208 @@ export const locations: LocationPage[] = [
       },
     ],
   },
+  {
+    slug: "tega-cay-sc",
+    name: "Tega Cay",
+    state: "SC",
+    title: "Crawl Space Repair & Drainage in Tega Cay, SC",
+    description:
+      "Tega Cay crawl space drainage, sump pumps, and encapsulation for peninsula and near-lake homes with humid air, shaded foundations, and storm runoff.",
+    h1: "Crawl space drainage and encapsulation in Tega Cay, SC",
+    quickAnswer:
+      "Tega Cay crawl spaces often combine lake humidity with lots that shed storm water slowly. Planning ranges match the rest of this metro: about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier, before drainage. A free moisture inspection checks standing water, humidity, and wood moisture before a liner is recommended.",
+    intro: [
+      "Tega Cay sits on a peninsula in Lake Wylie. Many homes are 1980s through 2000s crawl space houses on wooded or sloped lots. Evening humidity off the water, shade under decks, and clay that stays wet after rain all show up under the floor.",
+      "A dehumidifier will not empty a crawl space that takes runoff or groundwater. The inspection separates lake humidity from bulk water so drainage and encapsulation are not swapped.",
+    ],
+    neighborhoods: [
+      "Tega Cay peninsula",
+      "Golf course and interior streets",
+      "Coves above Lake Wylie",
+      "Roads toward Fort Mill",
+    ],
+    sections: [
+      {
+        heading: "Peninsula humidity and shaded foundations",
+        body: [
+          "Open foundation vents on the Tega Cay peninsula often pull humid lake air across cooler joists and ducts. Summer condensation, fallen fiberglass, and a musty first floor are common even when the yard looks dry.",
+          "Once bulk water is controlled, encapsulation and a crawl space dehumidifier are the usual humidity repairs. Planning ranges are the same published metro ranges used on the cost guide.",
+        ],
+      },
+      {
+        heading: "Runoff, slopes, and drainage",
+        body: [
+          "Sloped lots can send roof and yard water toward a downhill foundation. Interior drainage and a sump may be needed where water collects and cannot leave by gravity. Discharge has to leave the foundation.",
+          "See the drainage and waterproofing pages for how French drains, sump pumps, and grading differ from a vapor barrier.",
+        ],
+      },
+      {
+        heading: "South Carolina sale paperwork",
+        body: [
+          "Tega Cay sales use the South Carolina CL-100 wood infestation report from a licensed pest professional. Under SC Regulation 27-1085, wood moisture of 20% or higher is treated as excessive. A moisture inspection is separate from that official report and can document humidity, wood condition, and repair needs before closing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why does my Tega Cay crawl space stay humid?",
+        answer:
+          "Lake humidity, shade, and open vents are common causes. If the soil is also wet after storms, drainage has to be checked before humidity control alone.",
+      },
+      {
+        question: "Do Tega Cay homes need a sump pump?",
+        answer:
+          "Some do, especially where water collects and cannot drain by gravity. A sump handles bulk water. Encapsulation and a dehumidifier handle vapor and humidity after the water is controlled.",
+      },
+      {
+        question: "How much does crawl space encapsulation cost in Tega Cay?",
+        answer:
+          "Planning ranges match the published metro guide: about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for full encapsulation with a dehumidifier. Drainage, mold cleaning, and joist repair are quoted after inspection.",
+      },
+      {
+        question: "Does a Tega Cay moisture inspection replace a CL-100?",
+        answer:
+          "No. The official SC CL-100 is issued by a licensed pest professional. A moisture inspection documents humidity, wood moisture, drainage, and repair needs.",
+      },
+      {
+        question: "Can you encapsulate a Tega Cay crawl space that floods?",
+        answer:
+          "Not as a first step. Standing water has to be drained and the space dried. A liner over mud will not hold.",
+      },
+    ],
+  },
+  {
+    slug: "lake-wylie-sc",
+    name: "Lake Wylie",
+    state: "SC",
+    title: "Crawl Space Moisture Repair in Lake Wylie, SC",
+    description:
+      "Lake Wylie crawl space repair for shoreline and near-lake homes: high water tables, groundwater, humidity, sump pumps, and encapsulation.",
+    h1: "Crawl space moisture and drainage repair in Lake Wylie, SC",
+    quickAnswer:
+      "Lake Wylie crawl spaces can take groundwater when the water table rises, even if gutters are fine. Drainage and a sump often come before encapsulation. Planning ranges remain about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier. Book a free moisture inspection to see which problem is present.",
+    intro: [
+      "Lake Wylie homes range from shoreline houses to inland streets toward Clover and Fort Mill. The shared issue is water: lake humidity in the air, and on some lots a water table that rises into the crawl space after prolonged rain.",
+      "Those are different repairs. Humidity calls for sealing and dehumidification. Groundwater calls for drainage and a sump that discharges away from the house.",
+    ],
+    neighborhoods: [
+      "Lake Wylie shoreline",
+      "Lake Wylie village area",
+      "Coves and low lake lots",
+      "Streets toward Fort Mill and Clover",
+    ],
+    sections: [
+      {
+        heading: "High water tables on lake lots",
+        body: [
+          "When the water table rises, water can enter through soil or foundation walls even if the roof is sound. Interior perimeter drainage and a sump pump are often the first bulk-water repairs. A vapor barrier laid over wet soil will not stop that water.",
+        ],
+      },
+      {
+        heading: "Humidity after the water is controlled",
+        body: [
+          "A crawl space can still run high humidity after drainage. Open vents pull lake air across cool surfaces. Encapsulation and a dehumidifier are the usual next step once the space can stay dry.",
+        ],
+      },
+      {
+        heading: "Lake Wylie inspections and SC CL-100 reports",
+        body: [
+          "South Carolina transactions use a CL-100 from a licensed pest professional. SC Regulation 27-1085 treats wood moisture of 20% or higher as excessive. Our moisture inspection is a separate record of humidity, wood condition, and repair scope.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why is my Lake Wylie crawl space wet after rain?",
+        answer:
+          "Possible causes are runoff, a high water table, and humid air. The inspection checks silt lines, humidity, and wood moisture so the repair matches the cause.",
+      },
+      {
+        question: "Should Lake Wylie crawl spaces be encapsulated?",
+        answer:
+          "Yes, when humidity stays high and bulk water is already controlled. Encapsulation is the wrong first step if the crawl space still floods.",
+      },
+      {
+        question: "What does crawl space repair cost in Lake Wylie?",
+        answer:
+          "Published planning ranges are about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier. Sumps, drains, and structural repair are quoted after inspection.",
+      },
+      {
+        question: "Do you serve Lake Wylie separately from Tega Cay?",
+        answer:
+          "Yes. Lake Wylie has its own page because shoreline water tables and inland lake-adjacent lots are not the same as every Tega Cay peninsula house. The older combined Tega Cay and Lake Wylie page remains available.",
+      },
+    ],
+  },
+  {
+    slug: "south-charlotte-nc",
+    name: "South Charlotte",
+    state: "NC",
+    title: "Crawl Space Encapsulation in South Charlotte, NC",
+    description:
+      "South Charlotte crawl space encapsulation, vapor barriers, and moisture inspections for Ballantyne, Steele Creek, and nearby Mecklenburg homes on red clay.",
+    h1: "Crawl space encapsulation and moisture repair in South Charlotte",
+    quickAnswer:
+      "South Charlotte crawl spaces sit on the same red clay and humid summers as Fort Mill, just across the state line. Many 1990s–2010s homes have vented crawl spaces, fallen fiberglass, and high summer humidity. Planning ranges are about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier. North Carolina sales use a WDIR rather than a South Carolina CL-100.",
+    intro: [
+      "South Charlotte includes Ballantyne, Steele Creek, and neighborhoods toward the Pineville and Fort Mill lines. Much of the housing is suburban crawl space construction on clay lots that drain slowly after summer storms.",
+      "The building science matches Fort Mill. The transaction paperwork does not: North Carolina uses a wood-destroying insect report, while South Carolina uses a CL-100.",
+    ],
+    neighborhoods: [
+      "Ballantyne",
+      "Steele Creek",
+      "Piper Glen area",
+      "Neighborhoods toward Pineville",
+      "South Charlotte streets near the state line",
+    ],
+    sections: [
+      {
+        heading: "Suburban crawl spaces on red clay",
+        body: [
+          "South Charlotte production homes often shipped with open vents and floor insulation. On red clay, storm water lingers at the foundation. Wet insulation, musty air, and high wood moisture are common inspection findings.",
+        ],
+      },
+      {
+        heading: "Encapsulation planning ranges",
+        body: [
+          "A vapor barrier alone often runs about $2,000 to $4,500. Full encapsulation with a dehumidifier commonly runs about $6,000 to $15,000. Drainage, mold cleaning, and joist repair are quoted after the moisture inspection. These are planning ranges, not a bid.",
+        ],
+      },
+      {
+        heading: "North Carolina WDIR vs South Carolina CL-100",
+        body: [
+          "A South Charlotte sale typically involves a North Carolina WDIR from a licensed pest professional. The NC Department of Agriculture wood-destroying insect report guidance treats elevated wood moisture as a condition that can favor termites. That report is not a moisture inspection. We document humidity, wood moisture, and repair needs separately.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you encapsulate crawl spaces in South Charlotte?",
+        answer:
+          "Yes, when humidity, wet insulation, or musty air show the crawl space is staying damp. The inspection decides whether encapsulation, drainage, or a smaller repair is the right scope.",
+      },
+      {
+        question: "Is South Charlotte crawl space work different from Fort Mill?",
+        answer:
+          "The climate and clay soils are similar. North Carolina sales use a WDIR, while South Carolina sales use a CL-100. Moisture findings still need their own inspection notes.",
+      },
+      {
+        question: "How much does encapsulation cost in South Charlotte?",
+        answer:
+          "Planning ranges match the metro cost guide: about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier, before drainage or structural add-ons.",
+      },
+      {
+        question: "Which South Charlotte areas do you inspect?",
+        answer:
+          "We schedule moisture inspections in South Charlotte, including Ballantyne, Steele Creek, and neighborhoods toward Pineville and the Fort Mill line.",
+      },
+      {
+        question: "Should I book an inspection before listing a South Charlotte home?",
+        answer:
+          "If the crawl space is musty, wet, or already noted by a buyer, a moisture inspection before or during the listing window gives you readings and a repair scope. It does not replace the official WDIR.",
+      },
+    ],
+  },
 ];
 
 export function getLocation(slug: string): LocationPage | undefined {
