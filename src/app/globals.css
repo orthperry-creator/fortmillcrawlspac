@@ -258,6 +258,46 @@ img { max-width: 100%; }
 
 .prose p { color: var(--slate); }
 .prose h2 { margin-top: 2rem; }
+.prose a,
+.section > p a { color: var(--emerald); font-weight: 700; }
+
+.blog-meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin: 0 0 0.5rem;
+}
+
+.blog-meta-hero { color: #c9d6e5; }
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.8rem 0;
+}
+
+.blog-tags li {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.85rem;
+  color: var(--slate);
+}
+
+.blog-tags-hero li {
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(255,255,255,0.16);
+  color: #e5eef7;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-size: 1.25rem;
+}
 
 .check-list, .plain-list { padding-left: 1.25rem; color: var(--slate); }
 .check-list { list-style: disc; }

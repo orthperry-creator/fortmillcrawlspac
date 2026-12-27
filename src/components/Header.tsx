@@ -38,6 +38,7 @@ export function Header() {
             </div>
           </details>
           <Link href="/crawl-space-encapsulation-cost">Cost guide</Link>
+          <Link href="/blog">Blog</Link>
           <Link href="/about">How we work</Link>
         </nav>
         <div className="header-actions">

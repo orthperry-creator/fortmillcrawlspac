@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/config/site";
 import { locations } from "@/content/locations";
 import { services } from "@/content/services";
+import { blogPosts, postPath } from "@/data/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -13,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services",
     "/locations",
     "/crawl-space-encapsulation-cost",
+    "/blog",
   ];
 
   return [
@@ -33,6 +35,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "weekly" as const,
       priority: 0.8,
+    })),
+    ...blogPosts.map((post) => ({
+      url: `${site.url}${postPath(post.slug)}`,
+      lastModified: new Date(`${post.updated}T00:00:00.000Z`),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
     })),
   ];
 }

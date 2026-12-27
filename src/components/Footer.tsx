@@ -37,6 +37,7 @@ export function Footer() {
         <div>
           <p className="footer-heading">Company</p>
           <Link href="/about">How we work</Link>
+          <Link href="/blog">Blog</Link>
           <Link href="/contact">Free moisture inspection</Link>
           <Link href="/privacy">Privacy</Link>
         </div>

@@ -8,6 +8,7 @@ import { site } from "@/config/site";
 import { homeFaqs } from "@/content/faqs";
 import { locations } from "@/content/locations";
 import { services } from "@/content/services";
+import { blogPosts, formatBlogDate, postPath, readingTimeMinutes } from "@/data/blog";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
@@ -119,6 +120,29 @@ export default function HomePage() {
             </article>
           ))}
         </div>
+      </section>
+
+      <section className="section">
+        <h2>Crawl space homeowner guides</h2>
+        <p className="lede">
+          Plain-language articles on encapsulation, cost, moisture, and inspections for Fort
+          Mill and nearby towns.
+        </p>
+        <div className="card-grid">
+          {blogPosts.map((post) => (
+            <article className="card" key={post.slug}>
+              <p className="blog-meta">
+                {formatBlogDate(post.published)} · {readingTimeMinutes(post)} min read
+              </p>
+              <h3>{post.title}</h3>
+              <p>{post.description}</p>
+              <Link href={postPath(post.slug)}>Read the guide</Link>
+            </article>
+          ))}
+        </div>
+        <p>
+          <Link href="/blog">See all crawl space articles</Link>
+        </p>
       </section>
 
       <section className="section two-col">
