@@ -1,0 +1,65 @@
+export const site = {
+  name: "Fort Mill Crawl Space",
+  legalName: "Fort Mill Crawl Space",
+  domain: "fortmillcrawlspace.com",
+  url: "https://fortmillcrawlspace.com",
+  tagline: "Crawl space encapsulation, moisture control, and structural repair for the Carolina Piedmont.",
+  description:
+    "Local crawl space encapsulation, vapor barriers, dehumidifiers, mold treatment, waterproofing, and joist repair for Fort Mill, Rock Hill, Charlotte, and nearby York County and South Charlotte towns.",
+  phoneDisplay: "(803) 735-6960",
+  phoneTel: "+18037356960",
+  email: "inspections@fortmillcrawlspace.com",
+  inspectionPromise:
+    "Free moisture inspection with humidity, wood-moisture, and drainage notes. No obligation to hire.",
+  hours: "Inspection scheduling Monday–Saturday",
+  primaryCity: "Fort Mill",
+  primaryRegion: "SC",
+  serviceAreas: [
+    "Fort Mill, SC",
+    "Rock Hill, SC",
+    "Charlotte, NC",
+    "Tega Cay, SC",
+    "Indian Land, SC",
+    "Lake Wylie, SC",
+    "Pineville, NC",
+    "Matthews, NC",
+    "York County, SC",
+    "South Charlotte, NC",
+  ],
+  towns: [
+    "Fort Mill",
+    "Rock Hill",
+    "Charlotte",
+    "Tega Cay",
+    "Indian Land",
+    "Lake Wylie",
+    "Pineville",
+    "Matthews",
+    "Other",
+  ],
+  services: [
+    "Crawl Space Encapsulation",
+    "Vapor Barrier Installation",
+    "Crawl Space Dehumidifiers",
+    "Crawl Space Mold Remediation",
+    "Crawl Space Waterproofing",
+    "Structural Joist Repair",
+    "Crawl Space Insulation",
+    "Real Estate Crawl Space Inspections",
+    "Not sure — need an inspection",
+  ],
+  symptoms: [
+    "Standing water",
+    "Musty odor",
+    "High humidity",
+    "Sagging floors",
+    "Visible mold",
+    "Wet insulation",
+    "Pest activity",
+    "High energy bills",
+  ],
+} as const;
+
+export type Town = (typeof site.towns)[number];
+export type ServiceOption = (typeof site.services)[number];
+export type Symptom = (typeof site.symptoms)[number];

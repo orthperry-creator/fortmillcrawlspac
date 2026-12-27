@@ -1,0 +1,47 @@
+import { FaqList } from "@/components/FaqList";
+import { JsonLd } from "@/components/JsonLd";
+import { site } from "@/config/site";
+import { breadcrumbJsonLd, faqJsonLd } from "@/lib/jsonld";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Privacy",
+  description: "How Fort Mill Crawl Space uses inspection request details.",
+  path: "/privacy",
+});
+
+const faqs = [
+  {
+    question: "What happens to an inspection request?",
+    answer:
+      "Name, phone, email, town, symptoms, and notes are stored so the request is not lost, and they are used only to schedule and follow up on the moisture inspection.",
+  },
+];
+
+export default function PrivacyPage() {
+  return (
+    <>
+      <JsonLd data={faqJsonLd(faqs)} />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Privacy", path: "/privacy" },
+        ])}
+      />
+      <section className="section prose">
+        <h1>Privacy</h1>
+        <p>
+          When you request a free moisture inspection, {site.name} stores your name, phone,
+          email, town, ZIP, service, symptoms, and notes so the request is not lost. Those
+          details are used to schedule and follow up on the inspection.
+        </p>
+        <p>
+          If a lead webhook is configured, the same request may be forwarded to that
+          destination for scheduling. We do not sell inspection requests. Questions can go to{" "}
+          <a href={`mailto:${site.email}`}>{site.email}</a>.
+        </p>
+        <FaqList faqs={faqs} />
+      </section>
+    </>
+  );
+}
