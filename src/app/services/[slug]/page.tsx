@@ -5,6 +5,7 @@ import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadForm } from "@/components/LeadForm";
 import { QuickAnswer } from "@/components/QuickAnswer";
+import { ServiceMedia } from "@/components/ServiceMedia";
 import { getService, services } from "@/content/services";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
@@ -64,6 +65,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           {service.intro.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
+          <ServiceMedia slug={service.slug} />
           {service.sections.map((section) => (
             <div key={section.heading}>
               <h2>{section.heading}</h2>
