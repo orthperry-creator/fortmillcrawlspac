@@ -110,7 +110,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               </li>
             ))}
           </ul>
-          <h2>Crawl space encapsulation FAQs</h2>
+          <h2>Frequently asked questions</h2>
           <FaqList faqs={post.faqs} />
         </article>
         <aside>

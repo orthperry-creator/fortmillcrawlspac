@@ -214,6 +214,179 @@ export const blogPosts: BlogPost[] = [
       { href: "/contact", label: "Free moisture inspection" },
     ],
   },
+  {
+    slug: "sc-cl-100-nc-wdir-crawl-space-moisture-home-sales",
+    title:
+      "Crawl Space Moisture & Wood Damage in Home Sales: SC CL-100 and NC Wood Destroying Insect Report (WDIR) Guide for Fort Mill, Tega Cay, Indian Land, Rock Hill, Lake Wylie & South Charlotte",
+    description:
+      "What the SC CL-100 and NC WDIR report about crawl space moisture and wood damage, why Piedmont clay and humidity cause findings, and what buyers and sellers can do before closing.",
+    h1: "Crawl space moisture and wood damage in Carolina home sales: SC CL-100 and NC WDIR guide",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    tags: [
+      "CL-100",
+      "WDIR",
+      "Home sales",
+      "Moisture",
+      "Fort Mill",
+      "Charlotte",
+    ],
+    keywords: [
+      "SC CL-100",
+      "NC WDIR",
+      "wood destroying insect report",
+      "crawl space moisture home sale",
+      "CL-100 wood moisture 20 percent",
+      "WDIR conducive conditions",
+      "Fort Mill CL-100 crawl space",
+      "Charlotte WDIR crawl space",
+      "Tega Cay CL-100",
+      "South Charlotte WDIR",
+    ],
+    quickAnswer:
+      "South Carolina sales use the official CL-100 wood infestation report from a licensed pest professional. It records wood-destroying insects, decay fungi below the first main floor, and excessive moisture, including wood at 20% moisture or higher or standing water. North Carolina sales use the WDIR 100, which reports wood-destroying insects and conditions conducive to termites, including crawl space wood at 20% moisture or higher. A separate moisture inspection shows what is wet, what is damaged, and which repair belongs in a Fort Mill, Tega Cay, Indian Land, Rock Hill, Lake Wylie, or South Charlotte closing.",
+    intro: [
+      "A Carolina closing often turns on two notes that sound similar and answer different questions. The home inspection may say the crawl space is damp. The pest report may mark excessive moisture, wood-destroying fungi, or conditions conducive to termites. Buyers, sellers, and agents then have to decide what those notes mean for wood, money, and the calendar.",
+      "This guide explains the South Carolina CL-100, the North Carolina Wood-Destroying Insect Report, the moisture and wood findings those forms record, why red clay and humid summers produce them, what each side can do before closing, and planning cost ranges for common fixes. The ranges match this site’s published figures and vary by home.",
+    ],
+    sections: [
+      {
+        heading: "Which report your sale uses: SC CL-100 or NC WDIR",
+        body: [
+          "The state line decides the form. Fort Mill, Tega Cay, Indian Land, Rock Hill, and Lake Wylie sales use South Carolina paperwork. Charlotte and South Charlotte sales use North Carolina paperwork. Crawl spaces can look the same on both sides of the line. The official pest report does not.",
+          "South Carolina’s official wood infestation report is commonly called the CL-100. [S.C. Code of Regulations 27-1085](https://www.law.cornell.edu/regulations/south-carolina/R-27-1085) requires that a wood infestation report issued for a sale or mortgage come from a Category 7A licensee covered by a pest control business license, on the most current official form. Clemson’s [Department of Pesticide Regulation](https://www.clemson.edu/public/regulatory/pesticide-regulation/) licenses that work. Chapter 27 is also published by the [South Carolina Legislature](https://www.scstatehouse.gov/coderegs/Chapter%2027.pdf).",
+          "North Carolina uses Form No. WDIR 100. The [NCDA&CS homebuyer guide](https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/structural/consumer-information/homeowners-guide-wood-destroying-insect-report) says only a Structural Pest Control Division licensee, or someone working for a licensee, may issue it, and that it is the only legal form for this purpose. The [Structural Pest Control Section](https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/structural) administers those rules. An [example WDIR-100](https://www.ncagr.gov/divisions/structural-pests-and-pesticides/wdir-100-example-form) is posted by the Department. NCPMA’s [WDIR accreditation](https://www.ncpestmanagement.org/aws/NCPMA/pt/sp/wdir) is a training credential beside the state license.",
+          "Fort Mill Crawl Space does not issue a CL-100 or a WDIR. A crawl space moisture inspection documents humidity, wood moisture, drainage, mold staining, and repair needs so you can respond to the official report. Local notes for [Fort Mill](/locations/fort-mill-sc), [Tega Cay](/locations/tega-cay-sc), [Indian Land](/locations/indian-land-sc), [Rock Hill](/locations/rock-hill-sc), [Lake Wylie](/locations/lake-wylie-sc), [Charlotte](/locations/charlotte-nc), and [South Charlotte](/locations/south-charlotte-nc) cover the housing and water conditions behind those findings.",
+        ],
+        bullets: [
+          "South Carolina sales: official wood infestation report, commonly called the CL-100",
+          "North Carolina sales: official WDIR 100 wood-destroying insect information report",
+          "Licensed pest professionals issue both official reports",
+          "A moisture inspection records humidity, wood, drainage, and repair scope",
+        ],
+      },
+      {
+        heading: "What a South Carolina CL-100 records about moisture and wood",
+        body: [
+          "Regulation 27-1085 sets a minimum inspection of accessible interior and exterior areas, including crawl spaces, attics, and utility areas. The inspector sounds and probes visible damage, takes representative wood moisture readings around the crawl space perimeter and center, and reports visible wood-destroying insects and insect damage. Below the first main living-area floor, the inspector also reports wood-destroying fungi and decay, whether active or not.",
+          "Excessive moisture conditions exist any time wood moisture-content readings reach or exceed 20%, or standing water is present in the crawl space or around the foundation. Wood-decay fungi become active, and decay damage occurs, at 28% wood moisture and above. The report must disclose the substructure moisture readings, plus decay, active decay fungi, or excessive moisture below the first main floor. Damage is reported whether or not it needs repair.",
+          "The CL-100 is not a warranty against future infestation, and it does not obligate the issuing company to correct reported damage. It is also not a report on health-related fungi. Musty odor and surface mold can still matter in a sale. They sit outside the CL-100’s assigned job. [EPA mold guidance](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) states that moisture control is the key to mold control, and that water-damaged areas should be dried within 24 to 48 hours.",
+          "The regulation also describes how excessive wood moisture is normally corrected: a polyethylene vapor barrier over the crawl space soil, or additional foundation vents. Poor drainage and a constant influx of water may require a sump pump and drain system. Fungicidal sprays for wood-destroying fungi may not be applied until the excessive moisture has been physically corrected. In this humid climate, adding vents is often a weaker drying plan. The official sequence is still clear: stop the water and the wet wood first, then treat fungi.",
+        ],
+      },
+      {
+        heading: "What a North Carolina WDIR records, and what it leaves out",
+        body: [
+          "The North Carolina WDIR is an insect report with a moisture-related duty. The NCDA&CS guide says the inspector must report visible wood-destroying insects and conditions conducive to subterranean termites. At a minimum, wood in direct soil contact, cellulose debris under a structure, and excessively wet wood — 20% moisture or greater — must be reported as conducive conditions. Wood-decay fungi may also be listed. Low wood-to-soil clearance, excessive crawl space moisture, construction flaws, or improper grading can also be conducive.",
+          "The WDIR reports visible presence or absence at the time of inspection. The inspector is not required to report the presence or extent of damage, although if insects are in the wooden members, some damage must be assumed. The WDIR will not reveal wood-decay fungi or wildlife. Structural, electrical, plumbing, and roof issues sit outside the form, except where a leak creates a conducive condition. The [WDIR-100 enforcement policy](https://www.ncagr.gov/divisions/structural-pests-and-pesticides/wdir-100-enforcement-policy/open) requires sale reports to use the WDIR 100 and requires excessively wet crawl space wood, measured with a moisture meter, to be reported.",
+          "That difference matters on the Charlotte side of the state line. A South Charlotte or Ballantyne buyer can receive a WDIR that flags 20% wood moisture and still need a separate look at decay, sill plates, joists, and the subfloor. Ask where the reading was taken, whether the wood is sound, and what is keeping it wet.",
+        ],
+      },
+      {
+        heading: "How the two reports treat moisture, fungi, and damage",
+        body: [
+          "Both states use 20% wood moisture as a reporting line. After that, the forms diverge. South Carolina’s CL-100 requires moisture readings, excessive-moisture disclosure, and decay-fungi findings below the first main floor. North Carolina’s WDIR requires excessively wet wood to be reported as a conducive condition for subterranean termites, and it does not require a wood-rot report. Asking only whether the termite letter was clear can miss the moisture note that drives the repair conversation.",
+          "A moisture inspection measures relative humidity, wood moisture at representative joists and sills, standing water or silt lines, vapor-barrier coverage, insulation, visible fungal growth, duct condensation, grade, and obvious framing problems. Those notes help you and your agent understand a repair. They sit beside the CL-100 or the WDIR, the general home inspection, and any structural evaluation.",
+          "Read the inaccessible-area list on either form. Insulation, stored items, low clearance, and a sealed hatch can hide the wood the transaction depends on. If the crawl space could not be entered, treat the moisture question as open until someone can measure it.",
+        ],
+        bullets: [
+          "20% wood moisture is a reporting threshold in both states",
+          "SC CL-100: moisture readings, excessive moisture, and decay fungi below the first main floor",
+          "NC WDIR: 20% wood moisture is a conducive condition; wood rot is not a required finding",
+          "Ask for the moisture range, locations, and inaccessible areas",
+        ],
+      },
+      {
+        heading: "Why Piedmont red clay and humidity produce these findings",
+        body: [
+          "Fort Mill, Rock Hill, Tega Cay, Indian Land, Lake Wylie, and South Charlotte sit on Piedmont red clay that drains slowly. After a summer storm, water can sit at the foundation even when the yard looks ordinary a day later. Many houses were built with open foundation vents meant to dry the crawl space. In this climate, July air is often wetter than the crawl space. Warm humid air enters the vents, hits cooler joists, ducts, and masonry, and leaves condensation behind.",
+          "That combination is why a CL-100 or WDIR can show elevated wood moisture even when nobody has seen a puddle. Soil vapor rises through bare dirt. Humid outdoor air wets the framing from above. Short downspouts and settled lots send roof water to the foundation. Lake Wylie lots can add a rising water table. Tega Cay adds lake humidity and shade. Older Rock Hill crawl spaces add low clearance and damp sills. Newer Indian Land and Fort Mill houses can still have a thin or incomplete ground cover.",
+          "The [U.S. Department of Energy Building America Solution Center](https://basc.pnnl.gov/), maintained with work from [Pacific Northwest National Laboratory](https://www.pnnl.gov/), recommends a continuous polyethylene ground cover and notes that crawl space moisture can promote mold and rot along floor joists and rim joists. Its [unvented crawl space guide](https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces) explains that closed crawl spaces reduce condensation from humid vent air. Its [water-management guide](https://basc.pnnl.gov/resource-guides/water-management-existing-crawlspace-floor) says bulk water and drainage should be addressed before a vented crawl space is closed. Confirm current forms with the issuing agency before you rely on a report in a live transaction.",
+        ],
+      },
+      {
+        heading: "What buyers and sellers can do before closing",
+        body: [
+          "Sellers have the longer runway. Before listing, open the hatch, look for standing water, fallen insulation, a torn liner, and stained sills, and book a moisture inspection if the first floor smells musty or a previous report mentioned damp wood. Repairing a known moisture problem before photos and showings is usually cleaner than negotiating it later. Keep invoices, photos, and any later pest report together.",
+          "Buyers should order the official pest report early, read the moisture and inaccessible-area notes, and use the inspection period to get a repair scope if wood moisture, decay, standing water, or conducive conditions are marked. Ask whether the 20% reading was one joist or a range, whether the wood is still solid, and whether water is entering from grade, groundwater, plumbing, or humid air.",
+          "Agents can keep the two reports in separate lanes. The licensed pest professional owns the CL-100 or WDIR. A moisture inspection owns humidity, wood condition, and the written scope. Deadlines are tight. Call with the inspection date and the property address. See [real estate crawl space inspections](/services/real-estate-crawl-space-inspections) for what those moisture notes include. The broader [encapsulation homeowner guide](/blog/crawl-space-encapsulation-homeowner-guide) covers how a sealed crawl space works after the transaction questions are answered.",
+        ],
+        bullets: [
+          "Sellers: inspect and repair known moisture issues before listing when the calendar allows",
+          "Buyers: read moisture, decay, conducive-condition, and inaccessible-area notes",
+          "Keep the official pest report separate from the moisture and repair scope",
+          "A dry April visit does not show how the crawl space will read in August",
+        ],
+      },
+      {
+        heading: "Planning cost ranges for common fixes after a moisture finding",
+        body: [
+          "Once the official report and a moisture inspection agree on the cause, the repair conversation becomes practical. The figures below are planning estimates for typical single-family crawl spaces in this metro. They vary by home. Square footage, crawl height, pier count, standing water, access, and wood damage all move the number.",
+          "A crawl space vapor barrier commonly runs about $2,000 to $4,500. Full encapsulation with a dehumidifier commonly runs about $6,000 to $15,000. A dehumidifier is usually part of that sealed-system range; this site does not publish a separate dehumidifier-only price. Drainage, sump pumps, mold cleaning, wet-insulation removal, and wood repair are quoted after inspection. Use the [encapsulation cost guide](/crawl-space-encapsulation-cost) for the published table and estimator, then get a written scope from a free moisture inspection.",
+          "Match the repair to the finding. Standing water points to [crawl space drainage](/services/crawl-space-drainage) or [waterproofing](/services/crawl-space-waterproofing) before any liner. Bare soil and vapor point to [vapor barrier installation](/services/vapor-barrier-installation). High humidity after the soil is covered points to [encapsulation](/services/crawl-space-encapsulation) and a [crawl space dehumidifier](/services/crawl-space-dehumidifiers). Soft sills, joists, or a bouncy floor point to [structural joist repair](/services/structural-joist-repair) after the wood is drying. Visible growth belongs with [mold remediation](/services/crawl-space-mold-remediation) after the moisture source is identified.",
+        ],
+      },
+      {
+        heading: "How to use the reports without stalling the closing",
+        body: [
+          "Start with the official form, then fill the gaps it is designed to leave. If the CL-100 marks excessive moisture or decay, or the WDIR marks 20% wood moisture or another conducive condition, get the locations and a moisture inspection before anyone argues about a credit. If the crawl space was inaccessible, schedule access. If water is standing, drain and dry the space before a liner. If wood is soft, check structure after the moisture source is identified.",
+          "The useful closing file is short: the official pest report, moisture and wood readings, photos, and a written repair scope if work is needed. Call (803) 735-6960 or request the free inspection.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is an SC CL-100?",
+        answer:
+          "The CL-100 is the common name for South Carolina’s official wood infestation report. A Category 7A licensed pest professional inspects accessible areas, including the crawl space, and reports wood-destroying insects, decay fungi below the first main floor, wood moisture readings, and excessive moisture. It is used for a sale or mortgage and records findings on the inspection date.",
+      },
+      {
+        question: "What is an NC WDIR?",
+        answer:
+          "The North Carolina WDIR is Form WDIR 100, the official wood-destroying insect information report. A licensed pest professional reports visible wood-destroying insects and conditions conducive to subterranean termites, including crawl space wood at 20% moisture or higher. Wood rot is not a required finding, and the form is not a structural damage report.",
+      },
+      {
+        question: "Does 20% wood moisture mean the joists must be replaced before closing?",
+        answer:
+          "A 20% reading is a moisture finding. In South Carolina, 20% or higher is excessive moisture, and decay fungi become active at 28% and above. In North Carolina, 20% or higher is a conducive condition for subterranean termites. Ask where the reading was taken, what is keeping the wood wet, and whether decay or lost strength was found. Replacement depends on wood condition.",
+      },
+      {
+        question: "Does a crawl space moisture inspection replace a CL-100 or WDIR?",
+        answer:
+          "Official SC CL-100 and NC WDIR reports are issued by licensed pest professionals. A moisture inspection documents humidity, wood moisture, drainage, mold staining, and repair needs. The two records answer different questions and often sit in the same transaction file.",
+      },
+      {
+        question: "Why do Fort Mill and South Charlotte crawl spaces get moisture findings so often?",
+        answer:
+          "Both sides of the state line share humid summers and red clay that drains slowly. Open foundation vents often bring wet outdoor air into the crawl space, and storm water can sit at the foundation. Those conditions raise wood moisture even when the living space looks dry.",
+      },
+      {
+        question: "How much do common crawl space fixes cost after a moisture finding?",
+        answer:
+          "Planning estimates on this site are about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for full encapsulation with a dehumidifier. Drainage, mold cleaning, and wood repair are quoted after inspection because they vary by home. These figures are planning ranges that vary by house.",
+      },
+    ],
+    relatedLinks: [
+      { href: "/services/real-estate-crawl-space-inspections", label: "Real estate crawl space inspections" },
+      { href: "/services/crawl-space-encapsulation", label: "Crawl space encapsulation" },
+      { href: "/crawl-space-encapsulation-cost", label: "Encapsulation cost guide" },
+      { href: "/services/vapor-barrier-installation", label: "Vapor barrier installation" },
+      { href: "/services/crawl-space-dehumidifiers", label: "Crawl space dehumidifiers" },
+      { href: "/services/crawl-space-waterproofing", label: "Crawl space waterproofing" },
+      { href: "/services/crawl-space-drainage", label: "Crawl space drainage" },
+      { href: "/services/crawl-space-mold-remediation", label: "Crawl space mold remediation" },
+      { href: "/services/structural-joist-repair", label: "Structural joist repair" },
+      { href: "/locations/fort-mill-sc", label: "Fort Mill crawl space help" },
+      { href: "/locations/tega-cay-sc", label: "Tega Cay crawl space help" },
+      { href: "/locations/indian-land-sc", label: "Indian Land crawl space help" },
+      { href: "/locations/rock-hill-sc", label: "Rock Hill crawl space help" },
+      { href: "/locations/lake-wylie-sc", label: "Lake Wylie crawl space help" },
+      { href: "/locations/charlotte-nc", label: "Charlotte crawl space help" },
+      { href: "/locations/south-charlotte-nc", label: "South Charlotte crawl space help" },
+      { href: "/blog/crawl-space-encapsulation-homeowner-guide", label: "Crawl space encapsulation homeowner guide" },
+      { href: "/contact", label: "Free moisture inspection" },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
