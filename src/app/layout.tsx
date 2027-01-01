@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { MobileBar } from "@/components/MobileBar";
 import { TrackingBoot } from "@/components/TrackingBoot";
 import { site } from "@/config/site";
-import { localBusinessJsonLd } from "@/lib/jsonld";
+import { localBusinessJsonLd, webSiteJsonLd } from "@/lib/jsonld";
 import "./globals.css";
 
 const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() ?? "";
@@ -16,44 +16,46 @@ const gaEnabled = /^G-[A-Z0-9]+$/.test(gaId);
 const sourceSans = Source_Sans_3({
   variable: "--font-source-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
   subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Crawl Space Encapsulation in Fort Mill, SC`,
-    template: `%s | ${site.name}`,
+    default: "Crawl Space Encapsulation in Fort Mill, SC",
+    template: "%s",
   },
-  description: site.description,
+  description:
+    "Crawl space encapsulation and repair for Fort Mill, Rock Hill, and nearby towns. Book a free moisture inspection with humidity and wood-moisture notes.",
   alternates: { canonical: site.url },
   openGraph: {
-    title: site.name,
-    description: site.description,
+    title: "Crawl Space Encapsulation in Fort Mill, SC",
+    description:
+      "Crawl space encapsulation and repair for Fort Mill, Rock Hill, and nearby towns. Book a free moisture inspection with humidity and wood-moisture notes.",
     url: site.url,
     siteName: site.name,
     locale: "en_US",
     type: "website",
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Fort Mill Crawl Space" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og.jpg"],
   },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${sourceSans.variable} ${fraunces.variable} h-full antialiased`}>
-      <head>
-        <meta property="og:title" content="Fort Mill Crawl Space" />
-        <meta property="og:image" content="/og.jpg" />
-        <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </head>
       <body className="min-h-full flex flex-col">
         <JsonLd data={localBusinessJsonLd()} />
+        <JsonLd data={webSiteJsonLd()} />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

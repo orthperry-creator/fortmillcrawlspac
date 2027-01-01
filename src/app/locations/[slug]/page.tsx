@@ -78,6 +78,18 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
               <li key={neighborhood}>{neighborhood}</li>
             ))}
           </ul>
+          {location.slug === "tega-cay-sc" ? (
+            <p>
+              Lake Wylie shoreline and village homes are covered on the{" "}
+              <Link href="/locations/lake-wylie-sc">Lake Wylie crawl space page</Link>.
+            </p>
+          ) : null}
+          {location.slug === "lake-wylie-sc" ? (
+            <p>
+              Peninsula homes in Tega Cay are covered on the{" "}
+              <Link href="/locations/tega-cay-sc">Tega Cay crawl space page</Link>.
+            </p>
+          ) : null}
           <h2>Crawl space services in {location.name}</h2>
           <ul className="plain-list">
             {services.map((service) => (
@@ -96,7 +108,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
           <h2>Free inspection in {location.name}</h2>
           <LeadForm
             defaultTown={
-              location.slug === "tega-cay-lake-wylie-sc" || location.slug === "tega-cay-sc"
+              location.slug === "tega-cay-sc"
                 ? "Tega Cay"
                 : location.slug === "lake-wylie-sc"
                   ? "Lake Wylie"

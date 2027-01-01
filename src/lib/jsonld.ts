@@ -16,17 +16,30 @@ export function localBusinessJsonLd() {
     email: site.email,
     description: site.description,
     image: `${site.url}/og.jpg`,
-    areaServed: site.serviceAreas.map((name) => ({
+    areaServed: [
+      "Fort Mill, SC",
+      "Rock Hill, SC",
+      "Indian Land, SC",
+      "Tega Cay, SC",
+      "Lake Wylie, SC",
+      "South Charlotte, NC",
+    ].map((name) => ({
       "@type": "AdministrativeArea",
       name,
     })),
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: site.primaryCity,
-      addressRegion: site.primaryRegion,
-      addressCountry: "US",
-    },
     priceRange: "$$",
+  };
+}
+
+export function webSiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
+    name: site.name,
+    url: site.url,
+    description: site.description,
+    publisher: { "@id": `${site.url}/#business` },
   };
 }
 
@@ -68,7 +81,7 @@ export function articleJsonLd(input: {
   const url = `${site.url}${input.path}`;
   return {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     headline: input.title,
     description: input.description,
     datePublished: input.published,
@@ -105,7 +118,7 @@ export function collectionPageJsonLd(input: {
       url: site.url,
     },
     hasPart: input.posts.map((post) => ({
-      "@type": "Article",
+      "@type": "BlogPosting",
       name: post.name,
       url: `${site.url}${post.path}`,
     })),

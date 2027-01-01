@@ -9,9 +9,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Crawl Space Encapsulation Cost in Fort Mill, Rock Hill & Charlotte",
+  title: "Crawl Space Encapsulation Cost Guide for Fort Mill",
   description:
-    "Published crawl space encapsulation cost ranges for Fort Mill, Rock Hill, and Charlotte, plus an instant ballpark estimator and free moisture inspection request.",
+    "See crawl space encapsulation cost ranges for Fort Mill and nearby towns, use the ballpark estimator, and book a free moisture inspection for a written price.",
   path: "/crawl-space-encapsulation-cost",
 });
 

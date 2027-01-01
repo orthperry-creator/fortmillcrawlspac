@@ -8,9 +8,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Crawl Space Service Areas | Fort Mill, Rock Hill, Charlotte",
+  title: "Crawl Space Service Area Pages near Fort Mill, SC",
   description:
-    "Crawl space encapsulation and repair across Fort Mill, Rock Hill, Indian Land, Tega Cay, Lake Wylie, South Charlotte, and Charlotte.",
+    "Find crawl space repair pages for Fort Mill, Rock Hill, Indian Land, Tega Cay, Lake Wylie, and South Charlotte. Book a free moisture inspection.",
   path: "/locations",
 });
 

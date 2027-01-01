@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/config/site";
@@ -5,8 +6,8 @@ import { breadcrumbJsonLd, faqJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Privacy",
-  description: "How Fort Mill Crawl Space uses inspection request details.",
+  title: "Privacy Policy for Fort Mill Crawl Space Inquiries",
+  description: "Read how Fort Mill Crawl Space uses inspection request details, lead IDs, and visit attribution. Questions can go to inspections@fortmillcrawlspace.com.",
   path: "/privacy",
 });
 
@@ -29,6 +30,9 @@ export default function PrivacyPage() {
         ])}
       />
       <section className="section prose">
+        <p className="crumbs">
+          <Link href="/">Home</Link> / Privacy
+        </p>
         <h1>Privacy</h1>
         <p>
           When you request a free moisture inspection, {site.name} stores your name, phone,

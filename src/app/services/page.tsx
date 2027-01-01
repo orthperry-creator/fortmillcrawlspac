@@ -8,9 +8,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Crawl Space Services in Fort Mill, Rock Hill & Charlotte",
+  title: "Crawl Space Repair and Encapsulation, Fort Mill SC",
   description:
-    "Crawl space encapsulation, vapor barriers, dehumidifiers, mold remediation, waterproofing, drainage, insulation, structural repair, and real estate inspections.",
+    "Compare crawl space services in Fort Mill and Charlotte, from encapsulation to drainage and repair. Book a free moisture inspection to choose a scope.",
   path: "/services",
 });
 

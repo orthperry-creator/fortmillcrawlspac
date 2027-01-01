@@ -102,6 +102,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ) : null}
             </div>
           ))}
+          <h2>Related crawl space guides</h2>
+          <ul className="plain-list">
+            {blogPosts
+              .filter((item) => item.slug !== post.slug)
+              .map((item) => (
+                <li key={item.slug}>
+                  <Link href={postPath(item.slug)}>{item.h1}</Link>
+                </li>
+              ))}
+          </ul>
           <h2>Related crawl space pages</h2>
           <ul className="plain-list">
             {post.relatedLinks.map((link) => (

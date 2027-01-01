@@ -14,8 +14,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Crawl Space Encapsulation in Fort Mill, Rock Hill & Charlotte",
-  description: site.description,
+  title: "Crawl Space Encapsulation in Fort Mill & Rock Hill",
+  description:
+    "Crawl space encapsulation and repair for Fort Mill, Rock Hill, and nearby towns. Book a free moisture inspection with humidity and wood-moisture notes.",
   path: "/",
 });
 
@@ -34,6 +35,18 @@ export default function HomePage() {
       />
       <JsonLd data={faqJsonLd(homeFaqs)} />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }])} />
+      <link
+        rel="preload"
+        as="image"
+        href={homeHero.desktopSrc}
+        media="(min-width: 761px)"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href={homeHero.mobileSrc}
+        media="(max-width: 760px)"
+      />
       <section className="hero hero-photo">
         <picture className="hero-picture">
           <source

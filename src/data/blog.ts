@@ -30,9 +30,10 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   {
     slug: "crawl-space-encapsulation-homeowner-guide",
-    title: "Crawl Space Encapsulation Guide for Fort Mill, Rock Hill & Charlotte",
+    title:
+      "Crawl Space Encapsulation Guide for Fort Mill Homes",
     description:
-      "A homeowner guide to crawl space encapsulation, cost, vapor barriers, dehumidifiers, moisture control, waterproofing, mold, insulation, repair, and inspections in the Carolina Piedmont.",
+      "This Fort Mill crawl space encapsulation guide covers cost, vapor barriers, humidity, and inspections. Book a free moisture inspection today.",
     h1: "Crawl space encapsulation guide for Fort Mill and the Charlotte metro",
     published: "2026-12-26",
     updated: "2026-12-26",
@@ -67,7 +68,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Crawl space encapsulation is a closed-system repair. A reinforced liner covers the soil and usually runs up the foundation walls. Seams are overlapped and taped. Vents are closed. Rim joists are air-sealed. When the space still cannot hold a stable humidity level, a crawl-space-rated dehumidifier finishes the job. The goal is wood, insulation, and indoor air that stay dry through a humid Carolina summer.",
           "A vented crawl space depends on outdoor air to carry moisture away. In a dry climate that can work. In Fort Mill and Charlotte, July air is often wetter than the crawl space. Warm humid air enters the vents, hits cooler joists, ducts, and masonry, and leaves condensation behind. That is why closing the vents without a liner and humidity control is not encapsulation, and why a liner laid loosely on dirt is not encapsulation either.",
-          "Encapsulation is usually the right conversation when humidity stays high, insulation is wet, ducts sweat, or a musty odor shows up upstairs. It is the wrong first step if water is standing on the soil. Bulk water has to be managed before a sealed liner can last. Read the local service pages for [Fort Mill](/locations/fort-mill-sc), [Rock Hill](/locations/rock-hill-sc), [Charlotte](/locations/charlotte-nc), [Tega Cay and Lake Wylie](/locations/tega-cay-lake-wylie-sc), and [Indian Land](/locations/indian-land-sc) if you want town-specific notes, then compare them with the [encapsulation service page](/services/crawl-space-encapsulation).",
+          "Encapsulation is usually the right conversation when humidity stays high, insulation is wet, ducts sweat, or a musty odor shows up upstairs. It is the wrong first step if water is standing on the soil. Bulk water has to be managed before a sealed liner can last. Read the local service pages for [Fort Mill](/locations/fort-mill-sc), [Rock Hill](/locations/rock-hill-sc), [Charlotte](/locations/charlotte-nc), [Tega Cay](/locations/tega-cay-sc), [Lake Wylie](/locations/lake-wylie-sc), and [Indian Land](/locations/indian-land-sc) if you want town-specific notes, then compare them with the [encapsulation service page](/services/crawl-space-encapsulation).",
         ],
         bullets: [
           "Soil and wall liner, not a scrap of plastic over part of the dirt",
@@ -217,9 +218,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sc-cl-100-nc-wdir-crawl-space-moisture-home-sales",
     title:
-      "Crawl Space Moisture & Wood Damage in Home Sales: SC CL-100 and NC Wood Destroying Insect Report (WDIR) Guide for Fort Mill, Tega Cay, Indian Land, Rock Hill, Lake Wylie & South Charlotte",
+      "SC CL-100 and NC WDIR Guide for Fort Mill Home Sales",
     description:
-      "What the SC CL-100 and NC WDIR report about crawl space moisture and wood damage, why Piedmont clay and humidity cause findings, and what buyers and sellers can do before closing.",
+      "See how crawl space moisture appears on SC CL-100 and NC WDIR home-sale reports in Fort Mill. Book a free moisture inspection before closing.",
     h1: "Crawl space moisture and wood damage in Carolina home sales: SC CL-100 and NC WDIR guide",
     published: "2026-12-29",
     updated: "2026-12-29",
@@ -390,9 +391,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "winter-crawl-space-vents-frozen-pipes-fort-mill-charlotte",
     title:
-      "Winter Crawl Space Care in Fort Mill, Rock Hill & South Charlotte: Vents, Frozen Pipes, Insulation and Winter Humidity",
+      "Winter Crawl Space Vent and Pipe Guide for Fort Mill",
     description:
-      "Should you close crawl space vents in winter in Fort Mill, Rock Hill, and South Charlotte? A January guide to frozen pipes, pipe insulation, heat cable, fallen fiberglass, winter moisture, and what to check after a freeze.",
+      "Winter crawl space care in Fort Mill covers vents, frozen pipes, and insulation after a freeze. Book a free moisture inspection after winter.",
     h1: "Winter crawl space care for Fort Mill, Rock Hill, and South Charlotte homes",
     published: "2027-01-01",
     updated: "2027-01-01",

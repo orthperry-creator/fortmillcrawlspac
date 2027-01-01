@@ -5,9 +5,10 @@ export const locations: LocationPage[] = [
     slug: "fort-mill-sc",
     name: "Fort Mill",
     state: "SC",
-    title: "Crawl Space Encapsulation & Repair in Fort Mill, SC",
+    title:
+      "Crawl Space Encapsulation and Repair in Fort Mill, SC",
     description:
-      "Fort Mill crawl space encapsulation, vapor barriers, dehumidifiers, mold treatment, and joist repair. Local moisture inspections for Baxter Village, Springfield, Kingsley, and Regent Park homes.",
+      "Crawl space encapsulation in Fort Mill helps vented homes on humid red clay. Book a free moisture inspection for humidity and wood readings.",
     h1: "Crawl space repair and encapsulation in Fort Mill, SC",
     quickAnswer:
       "Fort Mill crawl spaces sit on red Piedmont clay and see long humid summers, so many 1990s–2010s vented crawl spaces stay wet even when the yard looks fine. Encapsulation, drainage, and humidity control are the usual repairs. A free moisture inspection measures humidity and wood moisture before any liner is recommended.",
@@ -81,9 +82,10 @@ export const locations: LocationPage[] = [
     slug: "rock-hill-sc",
     name: "Rock Hill",
     state: "SC",
-    title: "Crawl Space Repair & Vapor Barriers in Rock Hill, SC",
+    title:
+      "Crawl Space Repair and Vapor Barriers in Rock Hill",
     description:
-      "Rock Hill crawl space repair for older and mid-century homes: vapor barriers, moisture control, sagging floors, and encapsulation near the Catawba River corridor.",
+      "Crawl space repair in Rock Hill covers older homes, vapor barriers, and sagging floors. Book a free moisture inspection for a written scope.",
     h1: "Crawl space moisture, vapor barriers, and sagging floors in Rock Hill",
     quickAnswer:
       "Rock Hill crawl spaces often combine older framing with Catawba River humidity and clay soils that stay wet after rain. Historic and mid-century homes commonly need vapor barriers, sill and joist repairs, and humidity control. A free inspection checks moisture and structure before a repair scope is written.",
@@ -149,9 +151,10 @@ export const locations: LocationPage[] = [
     slug: "charlotte-nc",
     name: "Charlotte",
     state: "NC",
-    title: "Crawl Space Encapsulation in Charlotte, NC | South Charlotte",
+    title:
+      "Charlotte NC Crawl Space Encapsulation and Repairs",
     description:
-      "Charlotte crawl space encapsulation and moisture repair for South Charlotte, Ballantyne, Matthews, Myers Park, and Dilworth homes on red clay soils.",
+      "Crawl space encapsulation in Charlotte addresses clay drainage and mixed-age housing. Book a free moisture inspection before choosing a repair.",
     h1: "Crawl space encapsulation and moisture repair in Charlotte, NC",
     quickAnswer:
       "Charlotte crawl spaces deal with the same humid summers and red clay drainage as the rest of the Piedmont. South Charlotte, Ballantyne, Matthews, Myers Park, and Dilworth homes often need encapsulation, vapor barriers, or joist repair when vents and soil moisture keep the crawl space wet. Energy use improves only after the space is dried and sealed.",
@@ -221,71 +224,13 @@ export const locations: LocationPage[] = [
     ],
   },
   {
-    slug: "tega-cay-lake-wylie-sc",
-    name: "Tega Cay & Lake Wylie",
-    state: "SC",
-    title: "Crawl Space Repair in Tega Cay & Lake Wylie, SC",
-    description:
-      "Lakefront crawl space moisture repair for Tega Cay and Lake Wylie homes: high water tables, humidity, drainage, sump pumps, and encapsulation.",
-    h1: "Crawl space moisture repair for Tega Cay and Lake Wylie homes",
-    quickAnswer:
-      "Tega Cay and Lake Wylie crawl spaces face lake humidity plus lots that can hold a high water table. Standing water, damp masonry, and summer condensation are common. Drainage and a sump often come before encapsulation. A free moisture inspection checks groundwater, humidity, and wood condition together.",
-    intro: [
-      "Lakefront and near-lake houses around Tega Cay and Lake Wylie live in a wetter microclimate than inland Fort Mill lots. Evening humidity off the water, shaded foundations, and soils that stay saturated after rain all raise crawl space moisture.",
-      "Some homes sit on slopes above the lake. Others sit closer to the water table. The repair is not the same. A dehumidifier will not empty a crawl space that takes groundwater after a storm.",
-    ],
-    neighborhoods: [
-      "Tega Cay peninsula",
-      "Lake Wylie shoreline",
-      "Lake Wylie village area",
-      "Near Fort Mill lake roads",
-      "Coves and sloped lake lots",
-    ],
-    sections: [
-      {
-        heading: "High water tables and standing water",
-        body: [
-          "When the water table rises, crawl spaces can take water through the soil or foundation even if the roof and gutters are fine. Interior drainage and a sump pump are often the first structural moisture repairs. Discharge has to leave the foundation, not recirculate beside the house.",
-        ],
-      },
-      {
-        heading: "Lakefront humidity and condensation",
-        body: [
-          "Even dry-looking lake crawl spaces can run high humidity. Open vents pull lake air across cool surfaces. Encapsulation and a dehumidifier are the usual humidity repairs once bulk water is controlled.",
-        ],
-      },
-      {
-        heading: "What lake homeowners should ask on inspection",
-        body: [
-          "Ask whether the moisture is groundwater, runoff, or humidity. Ask whether wood moisture is elevated at the sills. Ask whether a liner is being proposed over wet soil. Those three answers decide the scope.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Why is my Lake Wylie crawl space wet?",
-        answer:
-          "Lake homes often combine high humidity with groundwater or runoff. The inspection separates standing water from humid air so the repair matches the cause.",
-      },
-      {
-        question: "Do Tega Cay crawl spaces need sump pumps?",
-        answer:
-          "Some do, especially where water collects and cannot drain by gravity. A sump is for bulk water. Encapsulation and dehumidification handle vapor and humidity after the water is controlled.",
-      },
-      {
-        question: "Can you encapsulate a lakefront crawl space?",
-        answer:
-          "Yes, after drainage and drying. Sealing a crawl space that still floods will not hold.",
-      },
-    ],
-  },
-  {
     slug: "indian-land-sc",
     name: "Indian Land",
     state: "SC",
-    title: "Crawl Space Encapsulation in Indian Land, SC",
+    title:
+      "Crawl Space Encapsulation for Indian Land, SC Homes",
     description:
-      "Indian Land crawl space encapsulation and moisture inspections for the Lancaster County corridor bordering Fort Mill and South Charlotte.",
+      "Crawl space encapsulation in Indian Land fits newer vented homes on Piedmont clay soils. Book a free moisture inspection for humidity readings.",
     h1: "Crawl space encapsulation and inspections in Indian Land, SC",
     quickAnswer:
       "Indian Land’s fast-growing Lancaster County corridor has many newer vented crawl spaces on Piedmont clay, a short drive from Fort Mill and Ballantyne. Humidity, settled grading, and incomplete vapor barriers are common. Encapsulation or a dehumidifier may be needed even on younger homes. Book a free moisture inspection for a written scope.",
@@ -341,14 +286,15 @@ export const locations: LocationPage[] = [
     slug: "tega-cay-sc",
     name: "Tega Cay",
     state: "SC",
-    title: "Crawl Space Repair & Drainage in Tega Cay, SC",
+    title:
+      "Crawl Space Repair and Drainage for Tega Cay Homes",
     description:
-      "Tega Cay crawl space drainage, sump pumps, and encapsulation for peninsula and near-lake homes with humid air, shaded foundations, and storm runoff.",
+      "Crawl space repair in Tega Cay covers peninsula humidity, runoff, and drainage. Book a free moisture inspection. Lake Wylie has its own page.",
     h1: "Crawl space drainage and encapsulation in Tega Cay, SC",
     quickAnswer:
       "Tega Cay crawl spaces often combine lake humidity with lots that shed storm water slowly. Planning ranges match the rest of this metro: about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier, before drainage. A free moisture inspection checks standing water, humidity, and wood moisture before a liner is recommended.",
     intro: [
-      "Tega Cay sits on a peninsula in Lake Wylie. Many homes are 1980s through 2000s crawl space houses on wooded or sloped lots. Evening humidity off the water, shade under decks, and clay that stays wet after rain all show up under the floor.",
+      "Tega Cay sits on a peninsula in Lake Wylie. Many homes are 1980s through 2000s crawl space houses on wooded or sloped lots. Evening humidity off the water, shade under decks, and clay that stays wet after rain all show up under the floor. Shoreline and village homes on the Lake Wylie side are covered on the Lake Wylie page.",
       "A dehumidifier will not empty a crawl space that takes runoff or groundwater. The inspection separates lake humidity from bulk water so drainage and encapsulation are not swapped.",
     ],
     neighborhoods: [
@@ -411,9 +357,10 @@ export const locations: LocationPage[] = [
     slug: "lake-wylie-sc",
     name: "Lake Wylie",
     state: "SC",
-    title: "Crawl Space Moisture Repair in Lake Wylie, SC",
+    title:
+      "Crawl Space Moisture Repair for Lake Wylie, SC Homes",
     description:
-      "Lake Wylie crawl space repair for shoreline and near-lake homes: high water tables, groundwater, humidity, sump pumps, and encapsulation.",
+      "Crawl space repair in Lake Wylie addresses high water tables, humidity, and sump needs. Book a free moisture inspection for lake-lot homes today.",
     h1: "Crawl space moisture and drainage repair in Lake Wylie, SC",
     quickAnswer:
       "Lake Wylie crawl spaces can take groundwater when the water table rises, even if gutters are fine. Drainage and a sump often come before encapsulation. Planning ranges remain about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier. Book a free moisture inspection to see which problem is present.",
@@ -466,7 +413,7 @@ export const locations: LocationPage[] = [
       {
         question: "Do you serve Lake Wylie separately from Tega Cay?",
         answer:
-          "Yes. Lake Wylie has its own page because shoreline water tables and inland lake-adjacent lots are not the same as every Tega Cay peninsula house. The older combined Tega Cay and Lake Wylie page remains available.",
+          "Yes. Lake Wylie has its own page because shoreline water tables and inland lake-adjacent lots are not the same as every Tega Cay peninsula house. The old combined Tega Cay and Lake Wylie URL now redirects to the Tega Cay page, which links to Lake Wylie.",
       },
     ],
   },
@@ -474,9 +421,10 @@ export const locations: LocationPage[] = [
     slug: "south-charlotte-nc",
     name: "South Charlotte",
     state: "NC",
-    title: "Crawl Space Encapsulation in South Charlotte, NC",
+    title:
+      "Crawl Space Encapsulation in South Charlotte, NC Homes",
     description:
-      "South Charlotte crawl space encapsulation, vapor barriers, and moisture inspections for Ballantyne, Steele Creek, and nearby Mecklenburg homes on red clay.",
+      "Crawl space encapsulation in South Charlotte helps Ballantyne and Steele Creek homes on red clay soils. Book a free moisture inspection today.",
     h1: "Crawl space encapsulation and moisture repair in South Charlotte",
     quickAnswer:
       "South Charlotte crawl spaces sit on the same red clay and humid summers as Fort Mill, just across the state line. Many 1990s–2010s homes have vented crawl spaces, fallen fiberglass, and high summer humidity. Planning ranges are about $2,000 to $4,500 for a vapor barrier and about $6,000 to $15,000 for encapsulation with a dehumidifier. North Carolina sales use a WDIR rather than a South Carolina CL-100.",

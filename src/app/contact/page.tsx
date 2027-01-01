@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadForm } from "@/components/LeadForm";
@@ -7,9 +8,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Book a Free Crawl Space Moisture Inspection",
+  title: "Book a Free Crawl Space Inspection in Fort Mill, SC",
   description:
-    "Request a free crawl space moisture inspection in Fort Mill, Rock Hill, Charlotte, Tega Cay, Indian Land, or Lake Wylie.",
+    "Request a free crawl space moisture inspection in Fort Mill, Rock Hill, or Tega Cay. Call (803) 735-6960 or send the form to schedule a visit.",
   path: "/contact",
 });
 
@@ -45,6 +46,9 @@ export default function ContactPage() {
       />
       <section className="page-hero">
         <div className="page-hero-inner">
+          <p className="crumbs">
+            <Link href="/">Home</Link> / Free inspection
+          </p>
           <h1>Book a free crawl space moisture inspection</h1>
           <QuickAnswer>
             {`A free moisture inspection is the next step if your Fort Mill, Rock Hill, or Charlotte crawl space is musty, wet, humid, or showing sagging floors. Call ${site.phoneDisplay} or send the form with your town, symptoms, and the service you think you need. We use those details only to schedule the visit.`}

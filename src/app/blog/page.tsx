@@ -8,9 +8,9 @@ import { breadcrumbJsonLd, collectionPageJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Crawl Space Blog for Fort Mill, Rock Hill & Charlotte",
+  title: "Crawl Space Guides for Fort Mill and Charlotte Homes",
   description:
-    "Homeowner guides on crawl space encapsulation, cost, vapor barriers, dehumidifiers, moisture, mold, insulation, repair, inspections, winter vents and frozen pipes, and SC CL-100 / NC WDIR home-sale prep in the Carolina Piedmont.",
+    "Read crawl space guides for Fort Mill and Charlotte homes, including cost, moisture, winter care, and home-sale reports. Book a free inspection.",
   path: "/blog",
 });
 

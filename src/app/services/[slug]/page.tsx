@@ -7,6 +7,7 @@ import { LeadForm } from "@/components/LeadForm";
 import { PublicSources } from "@/components/PublicSources";
 import { QuickAnswer } from "@/components/QuickAnswer";
 import { ServiceMedia } from "@/components/ServiceMedia";
+import { locations } from "@/content/locations";
 import { getService, services } from "@/content/services";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
@@ -90,6 +91,16 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <PublicSources />
           <h2>{service.name} FAQs</h2>
           <FaqList faqs={service.faqs} />
+          <h2>{service.name} in nearby towns</h2>
+          <ul className="plain-list">
+            {locations.map((location) => (
+              <li key={location.slug}>
+                <Link href={`/locations/${location.slug}`}>
+                  {service.name} in {location.name}, {location.state}
+                </Link>
+              </li>
+            ))}
+          </ul>
           {related.length > 0 ? (
             <>
               <h2>Related crawl space services</h2>

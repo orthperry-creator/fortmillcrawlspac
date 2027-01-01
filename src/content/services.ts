@@ -5,9 +5,10 @@ export const services: ServicePage[] = [
     slug: "crawl-space-encapsulation",
     name: "Crawl Space Encapsulation",
     shortName: "Encapsulation",
-    title: "Crawl Space Encapsulation in Fort Mill, Rock Hill & Charlotte",
+    title:
+      "Crawl Space Encapsulation Service in Fort Mill, SC",
     description:
-      "Sealed crawl space encapsulation with 12-mil and 20-mil vapor barriers, closed vents, wall liners, and conditioned crawl spaces for Fort Mill, Rock Hill, and Charlotte homes.",
+      "Crawl space encapsulation in Fort Mill seals soil, walls, and vents to control humidity. Book a free moisture inspection for a written scope.",
     h1: "Crawl space encapsulation for Fort Mill, Rock Hill, and Charlotte homes",
     quickAnswer:
       "Crawl space encapsulation seals the dirt floor, foundation walls, and vents so humid outdoor air and soil moisture stay out of the house. In Fort Mill, Rock Hill, and Charlotte, a full encapsulation with a dehumidifier commonly runs about $6,000 to $15,000. Most homes take one to three days after a free moisture inspection.",
@@ -96,9 +97,10 @@ export const services: ServicePage[] = [
     slug: "vapor-barrier-installation",
     name: "Vapor Barrier Installation",
     shortName: "Vapor barriers",
-    title: "Crawl Space Vapor Barrier Installation | Fort Mill & Charlotte",
+    title:
+      "Crawl Space Vapor Barrier Installation in Fort Mill",
     description:
-      "Crawl space vapor barrier installation for Fort Mill, Rock Hill, and Charlotte homes. 12-mil and 20-mil liners that cover soil, seams, and foundation walls.",
+      "Crawl space vapor barrier installation in Fort Mill covers soil, seams, and piers with a sealed liner. Book a free moisture inspection today.",
     h1: "Crawl space vapor barrier installation in the Charlotte metro",
     quickAnswer:
       "A crawl space vapor barrier is a sealed liner over the soil that slows moisture rising into the joists. In Fort Mill, Rock Hill, and Charlotte, vapor barrier installation commonly costs about $2,000 to $4,500. It is the first layer of encapsulation and works best when seams, piers, and walls are detailed, not just covered.",
@@ -177,9 +179,10 @@ export const services: ServicePage[] = [
     slug: "crawl-space-dehumidifiers",
     name: "Crawl Space Dehumidifiers",
     shortName: "Dehumidifiers",
-    title: "Crawl Space Dehumidifiers & Humidity Control | Fort Mill SC",
+    title:
+      "Crawl Space Dehumidifier Installation in Fort Mill",
     description:
-      "Commercial-grade crawl space dehumidifiers and humidity control for encapsulated crawl spaces in Fort Mill, Rock Hill, Charlotte, and nearby towns.",
+      "Crawl space dehumidifiers in Fort Mill help sealed crawl spaces stay dry through humid summers. Book a free moisture inspection to size one.",
     h1: "Crawl space dehumidifiers for humid Carolina crawl spaces",
     quickAnswer:
       "A crawl space dehumidifier holds humidity down after the space is sealed, usually with a condensate line to a drain or pump. In Fort Mill and Charlotte summers, many encapsulated crawl spaces need one to stay near 50 to 55 percent relative humidity. Units are sized to the crawl space, not borrowed from a bedroom model.",
@@ -256,9 +259,10 @@ export const services: ServicePage[] = [
     slug: "crawl-space-mold-remediation",
     name: "Crawl Space Mold Remediation",
     shortName: "Mold remediation",
-    title: "Crawl Space Mold Remediation | Fort Mill, Rock Hill, Charlotte",
+    title:
+      "Crawl Space Mold Remediation in Fort Mill, SC Homes",
     description:
-      "Crawl space mold remediation for Fort Mill and Charlotte homes: fungal treatment, wood moisture control, wet insulation removal, and musty odor correction.",
+      "Crawl space mold remediation in Fort Mill starts with drying wood and cleaning affected areas. Book a free moisture inspection before treatment.",
     h1: "Crawl space mold remediation and musty odor control",
     quickAnswer:
       "Crawl space mold grows when wood and air stay damp, often above about 60 percent humidity for long stretches. Remediation means finding the moisture source, cleaning or removing affected material, drying the wood, and keeping humidity down so the growth does not return. Spraying without drying the crawl space is a temporary cosmetic step.",
@@ -341,9 +345,10 @@ export const services: ServicePage[] = [
     slug: "crawl-space-waterproofing",
     name: "Crawl Space Waterproofing",
     shortName: "Waterproofing",
-    title: "Crawl Space Waterproofing, Drains & Sump Pumps | Fort Mill",
+    title:
+      "Crawl Space Waterproofing for Fort Mill Clay Soils",
     description:
-      "Crawl space waterproofing for standing water in Fort Mill, Rock Hill, and Charlotte: interior French drains, sump pumps, and drainage that protects encapsulation.",
+      "Crawl space waterproofing in Fort Mill addresses standing water and wet clay soils before a liner goes down. Book a free moisture inspection.",
     h1: "Crawl space waterproofing for standing water and wet Piedmont soils",
     quickAnswer:
       "Crawl space waterproofing moves water out before it soaks soil, piers, and joists. Interior French drains and a sump pump are common when rain or a high water table leaves standing water under Fort Mill, Rock Hill, or Charlotte homes. Encapsulation should follow drying and drainage, not cover active puddles.",
@@ -422,9 +427,10 @@ export const services: ServicePage[] = [
     slug: "crawl-space-drainage",
     name: "Crawl Space Drainage",
     shortName: "Drainage",
-    title: "Crawl Space Drainage, French Drains & Sump Pumps | Fort Mill",
+    title:
+      "Crawl Space Drainage and Sump Pumps in Fort Mill, SC",
     description:
-      "Crawl space drainage for Fort Mill, Rock Hill, and Charlotte homes: interior French drains, perimeter drain tile, sump pumps, battery backups, and downspout runoff.",
+      "Crawl space drainage in Fort Mill uses French drains, sump pumps, and downspout fixes to move bulk water out. Book a free moisture inspection.",
     h1: "Crawl space drainage for French drains, sump pumps, and runoff",
     quickAnswer:
       "Crawl space drainage moves bulk water out of the crawl space so soil, piers, and joists can dry. Interior French drains or perimeter drain tile collect water and send it to a sump pump. Battery backup matters when storms and outages overlap. Exterior grading and downspouts still have to stop dumping water at the foundation. Drainage is quoted after inspection; it is separate from encapsulation pricing.",
@@ -513,9 +519,10 @@ export const services: ServicePage[] = [
     slug: "structural-joist-repair",
     name: "Structural Crawl Space Repair",
     shortName: "Structural repair",
-    title: "Structural Crawl Space Repair & Sagging Floors | Fort Mill SC",
+    title:
+      "Structural Crawl Space Repair for Fort Mill, SC Homes",
     description:
-      "Structural crawl space repairs for Fort Mill, Rock Hill, and Charlotte homes: sagging or bouncy floors, sistered joists, beam and pier stabilization, and subfloor rot.",
+      "Structural crawl space repair in Fort Mill fixes sagging floors, joists, beams, and piers. Book a free moisture inspection before any repair.",
     h1: "Structural crawl space repairs for sagging floors, joists, and piers",
     quickAnswer:
       "Structural crawl space repairs fix sagging or bouncy floors after moisture has weakened joists, beams, piers, or the subfloor. Common work includes sistering joists, stabilizing beams and piers, and replacing rotted subfloor or sill wood. Moisture control has to follow, or the new wood faces the same conditions.",
@@ -595,9 +602,10 @@ export const services: ServicePage[] = [
     slug: "crawl-space-insulation",
     name: "Crawl Space Insulation",
     shortName: "Insulation",
-    title: "Crawl Space Insulation & Rim Joist Sealing | Charlotte Metro",
+    title:
+      "Crawl Space Insulation Replacement in Fort Mill, SC",
     description:
-      "Crawl space insulation for Fort Mill and Charlotte homes: closed-cell foam, rigid foam board, rim joist sealing, and removal of old wet fiberglass.",
+      "Crawl space insulation in Fort Mill should follow drying, because wet fiberglass fails under the floor. Book a free moisture inspection today.",
     h1: "Crawl space insulation, rim joist sealing, and wet fiberglass removal",
     quickAnswer:
       "Crawl space insulation works when the space is dry. Closed-cell foam or rigid foam at the walls and rim joists outperforms wet fiberglass batts hanging between floor joists. In Fort Mill and Charlotte, old crawl space fiberglass often sags, holds moisture, and should come out before the crawl space is sealed.",
@@ -679,9 +687,10 @@ export const services: ServicePage[] = [
     slug: "real-estate-crawl-space-inspections",
     name: "Real Estate Crawl Space Inspections",
     shortName: "Real estate inspections",
-    title: "Real Estate Crawl Space Inspections | Fort Mill & Charlotte",
+    title:
+      "Real Estate Crawl Space Inspections in Fort Mill, SC",
     description:
-      "Pre-listing and buyer crawl space moisture inspections for Fort Mill, Rock Hill, and Charlotte. Moisture notes that support SC CL-100 and NC WDIR transaction prep.",
+      "Real estate crawl space inspections in Fort Mill document moisture and wood condition before closing. Book a free moisture inspection visit.",
     h1: "Real estate crawl space inspections for buyers and sellers",
     quickAnswer:
       "A real estate crawl space inspection documents moisture, wood condition, drainage, and repair needs before a Fort Mill, Rock Hill, or Charlotte closing. It supports transaction prep alongside official SC CL-100 or NC WDIR wood-destroying insect reports, which are issued by licensed pest professionals. Buyers and sellers use the moisture findings to scope repairs before deadlines.",

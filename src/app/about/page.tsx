@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
 import { QuickAnswer } from "@/components/QuickAnswer";
@@ -6,9 +7,9 @@ import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "How Fort Mill Crawl Space Inspections and Repairs Work",
+  title: "Crawl Space Moisture Inspection Process, Fort Mill SC",
   description:
-    "What a free Fort Mill Crawl Space moisture inspection measures, how findings are explained, and how a written repair scope is prepared.",
+    "See how a Fort Mill crawl space inspection measures humidity and wood moisture, then explains a written repair scope. Book a free inspection.",
   path: "/about",
 });
 
@@ -30,6 +31,9 @@ export default function AboutPage() {
       />
       <section className="page-hero">
         <div className="page-hero-inner">
+          <p className="crumbs">
+            <Link href="/">Home</Link> / How we work
+          </p>
           <h1>How we inspect and repair crawl spaces</h1>
           <QuickAnswer>
             We measure humidity and wood moisture, check for standing water and look at the

@@ -1,8 +1,8 @@
 export const site = {
   name: "Fort Mill Crawl Space",
   legalName: "Fort Mill Crawl Space",
-  domain: "fortmillcrawlspace.com",
-  url: "https://fortmillcrawlspace.com",
+  domain: "www.fortmillcrawlspace.com",
+  url: "https://www.fortmillcrawlspace.com",
   tagline: "Crawl space encapsulation, moisture control, and structural repair for the Carolina Piedmont.",
   description:
     "Local crawl space encapsulation, vapor barriers, dehumidifiers, mold treatment, waterproofing, and joist repair for Fort Mill, Rock Hill, Charlotte, and nearby York County and South Charlotte towns.",
