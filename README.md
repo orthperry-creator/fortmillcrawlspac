@@ -12,7 +12,7 @@ Edit `src/config/site.ts`:
 
 ## Leads
 
-Inspection requests post to `/api/leads`. They are stored in Postgres when `DATABASE_URL` is set, and in local PGlite otherwise. Each saved lead is emailed to `leadNotifyEmail` in `src/config/site.ts` when `RESEND_API_KEY` is set. If `LEAD_WEBHOOK_URL` is set to an `https` URL, each lead is also forwarded there.
+Inspection requests post to `/api/leads`. They are stored in Postgres when `DATABASE_URL` is set, and in local PGlite otherwise. Each saved lead is emailed when `RESEND_API_KEY` is set. The recipient is `LEAD_NOTIFY_EMAIL` when that variable is set, otherwise `leadNotifyEmail` in `src/config/site.ts` (`fortmillcrawlspace@gmail.com`). The sender is `LEAD_FROM_EMAIL` when set, otherwise `Fort Mill Crawl Space <onboarding@resend.dev>`. Resend's test sender only delivers to the email that owns the Resend account, so production delivery to `fortmillcrawlspace@gmail.com` needs a verified sending domain and a matching `LEAD_FROM_EMAIL`. If `LEAD_WEBHOOK_URL` is set to an `https` URL, each lead is also forwarded there. See `.env.example`.
 
 ## Local development
 

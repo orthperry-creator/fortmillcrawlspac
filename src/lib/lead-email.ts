@@ -67,7 +67,8 @@ export async function sendLeadEmail(lead: LeadEmail): Promise<boolean> {
 
   const to = process.env.LEAD_NOTIFY_EMAIL?.trim() || site.leadNotifyEmail;
   const from =
-    process.env.LEAD_FROM_EMAIL?.trim() || "Fort Mill Crawl Space <onboarding@resend.dev>";
+    process.env.LEAD_FROM_EMAIL?.trim() ||
+    "Fort Mill Crawl Space <onboarding@resend.dev>";
 
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",

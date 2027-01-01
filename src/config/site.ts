@@ -9,7 +9,7 @@ export const site = {
   phoneDisplay: "(803) 735-6960",
   phoneTel: "+18037356960",
   email: "inspections@fortmillcrawlspace.com",
-  leadNotifyEmail: "orthperry@gmail.com",
+  leadNotifyEmail: "fortmillcrawlspace@gmail.com",
   inspectionPromise:
     "Free moisture inspection with humidity, wood-moisture, and drainage notes. No obligation to hire.",
   hours: "Inspection scheduling Monday–Saturday",
