@@ -387,6 +387,184 @@ export const blogPosts: BlogPost[] = [
       { href: "/contact", label: "Free moisture inspection" },
     ],
   },
+  {
+    slug: "winter-crawl-space-vents-frozen-pipes-fort-mill-charlotte",
+    title:
+      "Winter Crawl Space Care in Fort Mill, Rock Hill & South Charlotte: Vents, Frozen Pipes, Insulation and Winter Humidity",
+    description:
+      "Should you close crawl space vents in winter in Fort Mill, Rock Hill, and South Charlotte? A January guide to frozen pipes, pipe insulation, heat cable, fallen fiberglass, winter moisture, and what to check after a freeze.",
+    h1: "Winter crawl space care for Fort Mill, Rock Hill, and South Charlotte homes",
+    published: "2027-01-01",
+    updated: "2027-01-01",
+    tags: [
+      "Winter",
+      "Frozen pipes",
+      "Vents",
+      "Insulation",
+      "Fort Mill",
+      "Charlotte",
+    ],
+    keywords: [
+      "close crawl space vents in winter",
+      "crawl space frozen pipes",
+      "winter crawl space moisture Fort Mill",
+      "crawl space insulation Rock Hill",
+      "crawl space heat tape Charlotte",
+      "pipe insulation Charlotte",
+      "crawl space vents Piedmont",
+    ],
+    quickAnswer:
+      "In Fort Mill, Rock Hill, Tega Cay, Indian Land, Lake Wylie, and South Charlotte, closing crawl space vents for a January freeze can protect pipes for a night. It is not a moisture repair. York, Lancaster, and Mecklenburg counties are IECC Climate Zone 3A, mixed-humid. Winter rain, red clay, and soil vapor keep crawl spaces wet after the cold snap. Sleeve exposed pipes or use listed heat cable, keep house heat on, and do not treat cardboard over vents as encapsulation. If insulation is down, wood is wet, or a pipe froze, book a free moisture inspection. Full encapsulation with a dehumidifier commonly costs about $6,000 to $15,000 as a planning range that varies by home.",
+    intro: [
+      "January in the Carolina Piedmont is mild most weeks and hard for a few nights. Homeowners in Fort Mill, Tega Cay, Indian Land, Rock Hill, Lake Wylie, and South Charlotte ask whether crawl space vents should be closed, whether pipes will freeze, and why insulation is on the dirt when the first floor feels cold. A vented crawl space is open to outdoor air, so a cold snap and a wet week both show up under the house.",
+      "This guide covers vents in this climate, frozen-pipe risk, pipe insulation and vent covers versus encapsulation, fallen subfloor insulation, winter moisture, dryer vents and space heaters, what to check after a freeze, and when to call a pro. Dollar figures are planning estimates. They vary by home and require an on-site inspection. Encapsulation and vapor-barrier ranges match this site’s published figures.",
+    ],
+    sections: [
+      {
+        heading: "Should you close crawl space vents in winter in the Piedmont?",
+        body: [
+          "Closing vents for a freeze night can reduce cold air on exposed pipes. Leaving vents as the year-round drying plan is a poor fit for Climate Zone 3A. York and Lancaster counties in South Carolina, and Mecklenburg County in North Carolina, are IECC zone 3A. The [2021 IECC climate-zone table](https://codes.iccsafe.org/content/IECC2021P3/chapter-3-re-general-requirements) lists those counties as 3A. The DOE Building America county guide from [Pacific Northwest National Laboratory](https://www.pnnl.gov/) lists them as mixed-humid. See the [OSTI record](https://www.osti.gov/biblio/1893981) and [PDF tables](https://www.osti.gov/servlets/purl/1893981/). DOE’s [climate-zone definitions](https://www.energy.gov/cmei/buildings/climate-zones) describe mixed-humid as more than 20 inches of annual precipitation and winter months that average below 45°F.",
+          "[NWS climate records for Charlotte](https://www.weather.gov/gsp/cltcli) show January nights near freezing, with occasional harder cold. The [1991–2020 January normals](https://www.weather.gov/media/gsp/Climate/CLT/CLTJANNORM.pdf) put the average high near 52°F and the average low near 32°F. Pipes can freeze on the colder nights. Clay and rain keep feeding moisture on the milder days.",
+          "The DOE [insulation renovation guide](https://www.energy.gov/sites/prod/files/2013/11/f5/insulation_guide.pdf) says that in humid zones, outside flood-prone areas, Building America scientists recommend closing crawl space vents before adding insulation, because vent air can deposit moisture that leads to mold and wood rot. The [Building America unvented crawl space guide](https://basc.pnnl.gov/resource-guides/unvented-insulated-crawlspaces) notes that humid vent air can condense on cooler joists. DOE’s [innovation summary](https://www.energy.gov/cmei/buildings/articles/unvented-conditioned-crawlspaces-building-america-top-innovation) records that outdoor air in humid climates is often wetter than crawl space air.",
+          "Foam or insulated covers can be part of a closed crawl space. Cardboard is a temporary freeze tactic. It does not cover the soil or control humidity. [IRC R408.3](https://codes.iccsafe.org/s/IRC2021P2/part-iii-building-planning-and-construction/IRC2021P2-Pt03-Ch04-SecR408.3) allows an unvented crawl space when exposed earth has a continuous Class I vapor retarder, joints are overlapped and sealed or taped, and the edges extend up the stem wall. The same section requires a drying method such as exhaust, conditioned air, a permitted existing plenum, or dehumidification. Local codes control the job. A [public excerpt of R408.3](https://up.codes/s/unvented-crawl-space) helps with reading; confirm the edition your jurisdiction enforces.",
+        ],
+        bullets: [
+          "Zone 3A mixed-humid: winter cold and year-round moisture both matter",
+          "Temporary vent covers can slow freeze air; they are not encapsulation",
+          "An unvented crawl space needs a continuous ground cover and a drying method",
+          "Drain bulk water before vents are sealed for good",
+        ],
+      },
+      {
+        heading: "Crawl space frozen pipes: why Piedmont houses still freeze",
+        body: [
+          "Crawl space frozen pipes are an occasional hard-freeze problem here. A house in Rock Hill or South Charlotte can go weeks without a scare, then lose a supply line on a night in the teens if the crawl space is open or the heat was set back hard. Water expands as it freezes and can split pipe. The [American Red Cross frozen-pipe guide](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html) lists crawl spaces among the unheated areas where supply pipes freeze most often.",
+          "The Red Cross recommends insulating pipes in unheated areas, considering pipe sleeves or UL-listed heat tape or heat cable, keeping the thermostat steady on very cold nights, letting a cold faucet drip, and leaving heat at no lower than 55°F if you will be away. Drain outdoor hose bibs and leave the outside valve open so leftover water can expand. Those steps protect pipes. They do not dry the crawl space.",
+          "Open vents, missing rim-joist sealing, and pipes near an outside wall see outdoor air first. A pipe buried in fallen wet fiberglass stays colder. Lake Wylie and Tega Cay add wind and shade. Older Rock Hill crawl spaces add low clearance. Newer Fort Mill and Indian Land houses can still have an unprotected run or a hose bib that was never winterized.",
+          "If a faucet only trickles, keep it open and warm the frozen section with a heating pad, hair dryer, space heater kept away from flammables, or hot towels. Do not use an open flame. If you cannot reach the frozen section safely, call a licensed plumber. After one pipe freezes, check the others.",
+        ],
+      },
+      {
+        heading: "Pipe insulation, heat cable, and vent covers versus full encapsulation",
+        body: [
+          "Pipe insulation and vent covers are the usual January purchases. Full encapsulation is the year-round moisture system. They solve different problems.",
+          "Foam pipe sleeves slow heat loss from a supply line. They do not warm the whole crawl space or stop soil vapor. Listed heat cable adds heat along a vulnerable pipe when insulation alone is not enough. Vent covers cut the draft that hits pipes near the foundation wall. The Building America unvented guide describes sealing rigid foam into vent openings after the floor and walls have a vapor retarder.",
+          "Vent covers alone leave the dirt open. The [encapsulation service page](/services/crawl-space-encapsulation) describes the closed system: liner, sealed vents, sealed rim joists, and humidity control. The [vapor barrier installation page](/services/vapor-barrier-installation) covers the ground cover Building America says every crawl space should have. See the [capillary-break guide](https://basc.pnnl.gov/resource-guides/capillary-break-crawlspace-floors-polyethylene-lapped-walls-and-piers-or-secured).",
+          "Use the smaller steps when the crawl space is otherwise dry and the only complaint is a cold pipe. Move to encapsulation when humidity stays high, insulation is wet, or a musty first floor returns. The [encapsulation homeowner guide](/blog/crawl-space-encapsulation-homeowner-guide) covers that sealed system.",
+        ],
+        bullets: [
+          "Pipe sleeves and listed heat cable protect a line; they do not dry soil",
+          "Vent covers reduce a draft; they are not a vapor barrier",
+          "Encapsulation closes vents as part of a lined, humidity-controlled space",
+          "Standing water still has to be drained before a liner goes down",
+        ],
+      },
+      {
+        heading: "Crawl space insulation in Rock Hill, Fort Mill, and Charlotte",
+        body: [
+          "Crawl space insulation in Rock Hill, Fort Mill, and Charlotte fails in winter when fiberglass batts sit in a damp, vented cavity. The batts absorb moisture, lose loft, and fall onto the soil. Cold floors in January often mean the insulation is no longer against the subfloor. Wet batts also hold water against the wood.",
+          "DOE’s insulation guide explains the condensation path. Fiberglass between floor joists is cool on the underside. If those surfaces drop below the dew point, condensation forms. Damp batts insulate poorly, and damp joists can rot. In humid zones the guide recommends closing the crawl space and insulating the walls after moisture is under control. The Building America unvented guide notes that a closed, insulated crawl space can help protect pipes from cold.",
+          "Putting fallen batts back up without asking why they fell usually repeats the failure. Wet, moldy, or crumbled batts should come out. On a sealed crawl space, insulation usually moves to the foundation walls and rim joists. The [crawl space insulation page](/services/crawl-space-insulation) covers that sequence.",
+        ],
+      },
+      {
+        heading: "Winter crawl space moisture in Fort Mill: rain, red clay, and the water table",
+        body: [
+          "Winter crawl space moisture in Fort Mill does not leave because the air feels drier upstairs. Red clay drains slowly. January rain still ponds at short downspouts. Soil vapor still rises through bare dirt. The [Building America ground-cover guide](https://basc.pnnl.gov/resource-guides/capillary-break-crawlspace-floors-polyethylene-lapped-walls-and-piers-or-secured) says a polyethylene ground cover belongs in vented and unvented crawl spaces. The [water-management guide](https://basc.pnnl.gov/resource-guides/water-management-existing-crawlspace-floor) says drainage comes before a vented crawl space is sealed, and notes sump pumps where a rising water table can wet the floor.",
+          "Fort Mill homes often have open vents and downspouts that dump beside the foundation. Tega Cay adds lake humidity and slopes that send runoff toward the house. Indian Land sits on the same clay. Rock Hill adds older, lower crawl spaces. Lake Wylie lots can take groundwater after winter rain. South Charlotte shares the clay across the state line. See [Fort Mill](/locations/fort-mill-sc), [Tega Cay](/locations/tega-cay-sc), [Indian Land](/locations/indian-land-sc), [Rock Hill](/locations/rock-hill-sc), [Lake Wylie](/locations/lake-wylie-sc), and [South Charlotte](/locations/south-charlotte-nc).",
+          "[EPA mold guidance](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) states that moisture control is the key to mold control, that wet materials should be dried within 24 to 48 hours, and that indoor humidity should stay below 60 percent. EPA also says to cover cold water pipes with insulation to help prevent condensation.",
+          "If winter rain leaves standing water, start with drainage. [Crawl space waterproofing](/services/crawl-space-waterproofing) covers bulk water, drains, and sump pumps. After the water is managed, a [crawl space dehumidifier](/services/crawl-space-dehumidifiers) belongs in a closed crawl space that still runs wet.",
+        ],
+      },
+      {
+        heading: "Space heaters, dryer vents, and other winter moisture sources",
+        body: [
+          "EPA’s mold guide says to vent clothes dryers and kerosene heaters outdoors where possible, because those appliances add water vapor. A dryer that dumps into the crawl space wets joists and insulation. Cold outdoor air does not cancel that moisture.",
+          "The Red Cross allows a portable space heater, kept away from flammables, as one way to thaw a frozen pipe. An open-flame or unvented combustion heater in a crawl space is a fire and moisture risk. Do not leave a heater unattended around fallen fiberglass. Do not use a kerosene or propane heater to thaw pipes.",
+          "A deep nighttime setback on a hard freeze leaves crawl space pipes closer to outdoor temperature. Holding a steady thermostat, and leaving heat at 55°F or higher when away, protects pipes. It does not replace insulating exposed lines.",
+        ],
+      },
+      {
+        heading: "What to check after a freeze",
+        body: [
+          "After a hard freeze, run each faucet and check hose bibs. Look for new ceiling stains or wet carpet near exterior walls. If you can enter the crawl space safely, look for split pipe, ice, wet soil, and soaked insulation. A pipe can split as it thaws.",
+          "Then look past the pipe. Check vent covers, fallen batts, a torn ground cover, standing water, and condensation on ducts. If wood looks stained or the first floor smells musty, book a moisture inspection.",
+          "If a pipe burst, shut off the water if you can do so safely. EPA’s 24-to-48-hour drying window still applies. Do not close the crawl space over standing water from a burst line.",
+        ],
+        bullets: [
+          "Test faucets, hose bibs, and the laundry after a freeze",
+          "Watch for leaks as frozen pipes thaw",
+          "Look for wet insulation, torn liner, and standing water",
+          "Dry wet materials promptly; do not seal over a leak",
+        ],
+      },
+      {
+        heading: "Planning cost ranges for winter crawl space work",
+        body: [
+          "These figures are planning estimates. They vary by home, access, and pipe length, and they are not a bid. An on-site inspection is required for a written price. Encapsulation and vapor-barrier ranges match the [encapsulation cost guide](/crawl-space-encapsulation-cost).",
+          "DIY foam pipe insulation is often about $20 to $150 in materials for accessible exposed runs. Retail insulated vent covers often run about $15 to $50 per vent. Professional pipe insulation often plans around $200 to $800. Listed heat cable often plans around $300 to $1,200. This site does not publish a separate price for those items.",
+          "Removing wet or fallen insulation is a published estimator add-on of about $600 to $2,200. Replacing subfloor insulation is quoted after inspection. A vapor barrier commonly runs about $2,000 to $4,500. Full encapsulation with a dehumidifier commonly runs about $6,000 to $15,000. Drainage and wood repair are quoted after inspection.",
+        ],
+      },
+      {
+        heading: "When to call a pro",
+        body: [
+          "Call a plumber for a frozen or burst pipe you cannot thaw safely. Book a moisture inspection when insulation is down, wood looks wet, vents were closed without a liner, or a freeze leak soaked the space. Do not seal vents over standing water.",
+          "A winter inspection measures humidity and wood moisture and says whether the problem is freeze risk, bulk water, soil vapor, or failed insulation. If a sale is underway, the [CL-100 and WDIR home-sale guide](/blog/sc-cl-100-nc-wdir-crawl-space-moisture-home-sales) covers that paperwork.",
+          "Call (803) 735-6960 or request the free inspection. There is no obligation to hire after the visit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I close crawl space vents in winter in Fort Mill or Charlotte?",
+        answer:
+          "Closing vents for a hard freeze can reduce cold air on exposed pipes. Leaving vents as the year-round drying plan is a poor fit for Climate Zone 3A. A lasting closed crawl space needs a continuous ground cover, sealed vents, and a drying method after drainage is under control. Cardboard over vents is not encapsulation.",
+      },
+      {
+        question: "Can crawl space pipes freeze in Rock Hill or South Charlotte?",
+        answer:
+          "Yes. Piedmont winters are often mild, and hard freezes still happen. Open vents, pipes near the foundation wall, and missing insulation raise the risk. Insulate exposed supply lines, consider listed heat cable on vulnerable runs, keep house heat on, and drain outdoor hose bibs before a cold snap.",
+      },
+      {
+        question: "Is pipe insulation or heat tape enough, or do I need encapsulation?",
+        answer:
+          "Pipe sleeves and listed heat cable protect a line from freezing. They do not cover soil, stop winter rain at the foundation, or control humidity. Encapsulation is the moisture system when the crawl space stays wet, insulation fails, or the first floor smells musty. An inspection decides which scope matches the house.",
+      },
+      {
+        question: "Why is crawl space insulation falling down in winter?",
+        answer:
+          "Fiberglass batts in a damp, vented crawl space absorb moisture, lose loft, and drop onto the soil. Cold floors in January are often a sign the batts are no longer against the subfloor. Wet or moldy insulation should come out. New insulation belongs after the crawl space can stay dry.",
+      },
+      {
+        question: "Does winter crawl space moisture go away when summer humidity ends?",
+        answer:
+          "No. Rain, red clay, soil vapor, and a high water table still wet crawl spaces in winter. Short downspouts and negative grade send water to the foundation. A dry-looking January week does not prove the wood is dry. Humidity and wood-moisture readings tell the clearer story.",
+      },
+      {
+        question: "How much does winter crawl space work cost?",
+        answer:
+          "Planning estimates vary by home and require an on-site inspection. DIY pipe sleeves are often about $20 to $150 in materials. Professional pipe insulation often plans around $200 to $800, and listed heat cable around $300 to $1,200. A vapor barrier commonly runs about $2,000 to $4,500. Full encapsulation with a dehumidifier commonly runs about $6,000 to $15,000. Drainage and wood repair are quoted after inspection.",
+      },
+    ],
+    relatedLinks: [
+      { href: "/services/crawl-space-insulation", label: "Crawl space insulation" },
+      { href: "/services/crawl-space-encapsulation", label: "Crawl space encapsulation" },
+      { href: "/services/crawl-space-dehumidifiers", label: "Crawl space dehumidifiers" },
+      { href: "/services/vapor-barrier-installation", label: "Vapor barrier installation" },
+      { href: "/services/crawl-space-waterproofing", label: "Crawl space waterproofing" },
+      { href: "/crawl-space-encapsulation-cost", label: "Encapsulation cost guide" },
+      { href: "/locations/fort-mill-sc", label: "Fort Mill crawl space help" },
+      { href: "/locations/rock-hill-sc", label: "Rock Hill crawl space help" },
+      { href: "/locations/indian-land-sc", label: "Indian Land crawl space help" },
+      { href: "/locations/tega-cay-sc", label: "Tega Cay crawl space help" },
+      { href: "/locations/lake-wylie-sc", label: "Lake Wylie crawl space help" },
+      { href: "/locations/south-charlotte-nc", label: "South Charlotte crawl space help" },
+      { href: "/blog/crawl-space-encapsulation-homeowner-guide", label: "Crawl space encapsulation homeowner guide" },
+      { href: "/blog/sc-cl-100-nc-wdir-crawl-space-moisture-home-sales", label: "SC CL-100 and NC WDIR home-sale guide" },
+      { href: "/contact", label: "Free moisture inspection" },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {

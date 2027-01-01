@@ -10,12 +10,12 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Crawl Space Blog for Fort Mill, Rock Hill & Charlotte",
   description:
-    "Homeowner guides on crawl space encapsulation, cost, vapor barriers, dehumidifiers, moisture, mold, insulation, repair, inspections, and SC CL-100 / NC WDIR home-sale prep in the Carolina Piedmont.",
+    "Homeowner guides on crawl space encapsulation, cost, vapor barriers, dehumidifiers, moisture, mold, insulation, repair, inspections, winter vents and frozen pipes, and SC CL-100 / NC WDIR home-sale prep in the Carolina Piedmont.",
   path: "/blog",
 });
 
 const quickAnswer =
-  "The Fort Mill Crawl Space blog explains crawl space encapsulation, cost, vapor barriers, dehumidifiers, moisture control, waterproofing, mold, insulation, repair, inspections, and how crawl space moisture shows up on SC CL-100 and NC WDIR home-sale reports. Start with a homeowner guide, then book a free moisture inspection if your crawl space is wet, musty, or part of a sale.";
+  "The Fort Mill Crawl Space blog explains crawl space encapsulation, cost, vapor barriers, dehumidifiers, moisture control, waterproofing, mold, insulation, repair, inspections, winter vents and frozen pipes, and how crawl space moisture shows up on SC CL-100 and NC WDIR home-sale reports. Start with a homeowner guide, then book a free moisture inspection if your crawl space is wet, musty, or part of a sale.";
 
 export default function BlogIndexPage() {
   return (
